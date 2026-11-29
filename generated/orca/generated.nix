@@ -8,34 +8,34 @@
 {
   orca-bin-darwin-arm64 = {
     pname = "orca-bin-darwin-arm64";
-    version = "v1.4.281";
+    version = "v1.4.282";
     src = fetchurl {
       url = "https://github.com/stablyai/orca/releases/latest/download/orca-macos-arm64.dmg";
-      sha256 = "sha256-nbXk/WUg20D36OIOFtm9rdpqzwaQhqVMq6VMwhdansg=";
+      sha256 = "sha256-RiqSLZGUq4l/PhIOyWVrcXDaB6JqwZ2gW5lOLj8NGZg=";
     };
   };
   orca-bin-darwin-x64 = {
     pname = "orca-bin-darwin-x64";
-    version = "v1.4.281";
+    version = "v1.4.282";
     src = fetchurl {
       url = "https://github.com/stablyai/orca/releases/latest/download/orca-macos-x64.dmg";
-      sha256 = "sha256-OcAZa06655UVV/EutZt1bHsTFAIgfkf8bmiGzdJ/mEY=";
+      sha256 = "sha256-dMYCo1kvxIJSFWVfBh+yHfJcv3KAlMlas7AkvhPAiKs=";
     };
   };
   orca-bin-linux-arm64 = {
     pname = "orca-bin-linux-arm64";
-    version = "v1.4.281";
+    version = "v1.4.282";
     src = fetchurl {
       url = "https://github.com/stablyai/orca/releases/latest/download/orca-linux-arm64.AppImage";
-      sha256 = "sha256-MPblEfc3P7xhi67xNlZVrYcfmthBovaoggCqONDEjG4=";
+      sha256 = "sha256-89YrYOJzC59RVzhYqwyxaa5ltOtc30CqbS+1J2eF9J4=";
     };
   };
   orca-bin-linux-x64 = {
     pname = "orca-bin-linux-x64";
-    version = "v1.4.281";
+    version = "v1.4.282";
     src = fetchurl {
       url = "https://github.com/stablyai/orca/releases/latest/download/orca-linux.AppImage";
-      sha256 = "sha256-TPdIy1s2Ch9TKEWtiPz1SpkEUnSumU/E2RS3Opi52JM=";
+      sha256 = "sha256-+nzpEvbaDivAkeXu9yaZFN4sCTNFWGtwB5sNurvziNA=";
     };
   };
 }
