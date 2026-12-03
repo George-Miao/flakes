@@ -8,37 +8,37 @@ Packages are sorted by their latest update, newest first.
 
 | Package name | Platform | Version | Last updated |
 | --- | --- | --- | --- |
+| computer-use-linux-aarch64 |  | v0.7.67 | 2026-12-03 04:52:11 UTC |
+| computer-use-linux-cosmic-aarch64 |  | v0.7.67 | 2026-12-03 04:52:11 UTC |
+| computer-use-linux-cosmic-x86_64 |  | v0.7.67 | 2026-12-03 04:52:11 UTC |
+| computer-use-linux-indicator-aarch64 |  | v0.7.67 | 2026-12-03 04:52:11 UTC |
+| computer-use-linux-indicator-x86_64 |  | v0.7.67 | 2026-12-03 04:52:11 UTC |
+| computer-use-linux-x86_64 |  | v0.7.67 | 2026-12-03 04:52:11 UTC |
+| kicad-mcp |  | v2.10.0 | 2026-12-03 04:52:11 UTC |
+| obscura-browser-bin | darwin-arm64 | v0.2.8 | 2026-12-03 04:52:11 UTC |
+|  | darwin-x64 | v0.2.8 | 2026-12-03 04:52:11 UTC |
+|  | linux-arm64 | v0.2.8 | 2026-12-03 04:52:11 UTC |
+|  | linux-x64 | v0.2.8 | 2026-12-03 04:52:11 UTC |
+| oh-my-pi | darwin-arm64 | v19.4.1 | 2026-12-03 04:52:11 UTC |
+|  | darwin-x64 | v19.4.1 | 2026-12-03 04:52:11 UTC |
+|  | linux-arm64 | v19.4.1 | 2026-12-03 04:52:11 UTC |
+|  | linux-x64 | v19.4.1 | 2026-12-03 04:52:11 UTC |
+| orca | darwin-arm64 | v1.4.287 | 2026-12-03 04:52:11 UTC |
+|  | darwin-x64 | v1.4.287 | 2026-12-03 04:52:11 UTC |
+|  | linux-arm64 | v1.4.287 | 2026-12-03 04:52:11 UTC |
+|  | linux-x64 | v1.4.287 | 2026-12-03 04:52:11 UTC |
+| vscode-insider | darwin-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/aaed1d59c26b612ed7495a34b0e154da910b0bcc/VSCode-darwin-arm64.zip | 2026-12-03 04:52:11 UTC |
+|  | linux-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/aaed1d59c26b612ed7495a34b0e154da910b0bcc/code-insider-arm64-1796189684.tar.gz | 2026-12-03 04:52:11 UTC |
+|  | linux-x64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/aaed1d59c26b612ed7495a34b0e154da910b0bcc/code-insider-x64-1796189835.tar.gz | 2026-12-03 04:52:11 UTC |
+| vscode | darwin-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/VSCode-darwin-arm64.zip | 2026-12-03 04:52:11 UTC |
+|  | linux-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/code-stable-arm64-1796167478.tar.gz | 2026-12-03 04:52:11 UTC |
+|  | linux-x64 | https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/code-stable-x64-1796167592.tar.gz | 2026-12-03 04:52:11 UTC |
 | verus | darwin-arm64 | 0.2026.11.29.f823b28 | 2026-11-30 16:51:01 UTC |
 |  | darwin-x64 | 0.2026.11.29.f823b28 | 2026-11-30 16:51:01 UTC |
 |  | linux-x64 | 0.2026.11.29.f823b28 | 2026-11-30 16:51:01 UTC |
-| oh-my-pi | darwin-arm64 | v19.4.0 | 2026-11-30 16:51:01 UTC |
-|  | darwin-x64 | v19.4.0 | 2026-11-30 16:51:01 UTC |
-|  | linux-arm64 | v19.4.0 | 2026-11-30 16:51:01 UTC |
-|  | linux-x64 | v19.4.0 | 2026-11-30 16:51:01 UTC |
-| orca | darwin-arm64 | v1.4.284 | 2026-11-30 16:51:01 UTC |
-|  | darwin-x64 | v1.4.284 | 2026-11-30 16:51:01 UTC |
-|  | linux-arm64 | v1.4.284 | 2026-11-30 16:51:01 UTC |
-|  | linux-x64 | v1.4.284 | 2026-11-30 16:51:01 UTC |
-| vscode-insider | darwin-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/ece165ef0878f6e663a4dd0f1ef99fd318f64443/VSCode-darwin-arm64.zip | 2026-11-30 16:51:01 UTC |
-|  | linux-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/ece165ef0878f6e663a4dd0f1ef99fd318f64443/code-insider-arm64-1796030352.tar.gz | 2026-11-30 16:51:01 UTC |
-|  | linux-x64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/ece165ef0878f6e663a4dd0f1ef99fd318f64443/code-insider-x64-1796030358.tar.gz | 2026-11-30 16:51:01 UTC |
-| computer-use-linux-aarch64 |  | v0.7.66 | 2026-11-27 14:58:34 UTC |
-| computer-use-linux-cosmic-aarch64 |  | v0.7.66 | 2026-11-27 14:58:34 UTC |
-| computer-use-linux-cosmic-x86_64 |  | v0.7.66 | 2026-11-27 14:58:34 UTC |
-| computer-use-linux-indicator-aarch64 |  | v0.7.66 | 2026-11-27 14:58:34 UTC |
-| computer-use-linux-indicator-x86_64 |  | v0.7.66 | 2026-11-27 14:58:34 UTC |
-| computer-use-linux-x86_64 |  | v0.7.66 | 2026-11-27 14:58:34 UTC |
 | jlcone | darwin-arm64 | 1.0.74 | 2026-11-27 14:58:34 UTC |
 |  | linux-x64 | 1.0.74 | 2026-11-27 14:58:34 UTC |
-| vscode | darwin-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/stable/661626d0e72f97806550790a98fb87116c9db825/VSCode-darwin-arm64.zip | 2026-11-25 15:31:48 UTC |
-|  | linux-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/stable/661626d0e72f97806550790a98fb87116c9db825/code-stable-arm64-1795525818.tar.gz | 2026-11-25 15:31:48 UTC |
-|  | linux-x64 | https://vscode.download.prss.microsoft.com/dbazure/download/stable/661626d0e72f97806550790a98fb87116c9db825/code-stable-x64-1795525921.tar.gz | 2026-11-25 15:31:48 UTC |
-| obscura-browser-bin | darwin-arm64 | v0.2.7 | 2026-11-14 12:06:40 UTC |
-|  | darwin-x64 | v0.2.7 | 2026-11-14 12:06:40 UTC |
-|  | linux-arm64 | v0.2.7 | 2026-11-14 12:06:40 UTC |
-|  | linux-x64 | v0.2.7 | 2026-11-14 12:06:40 UTC |
 | clashx-meta |  | v1.4.48 | 2026-11-13 13:03:33 UTC |
-| kicad-mcp |  | v2.9.0 | 2026-11-12 13:45:52 UTC |
 | kicad-skip |  | 0.2.5 | 2026-11-11 03:12:28 UTC |
 | verit |  | 2021.06.2 | 2026-10-30 03:39:18 UTC |
 | bluetooth-manager-sidebar |  | 1.0.0 | 2026-10-30 01:56:48 UTC |

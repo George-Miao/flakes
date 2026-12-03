@@ -8,34 +8,34 @@
 {
   obscura-browser-bin-darwin-arm64 = {
     pname = "obscura-browser-bin-darwin-arm64";
-    version = "v0.2.7";
+    version = "v0.2.8";
     src = fetchTarball {
-      url = "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.7/obscura-aarch64-macos.tar.gz";
-      sha256 = "sha256-YcLQ0DcUutH9x9aHTiNEIRtqr6Z1RZyuOMSnM6PfeTg=";
+      url = "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.8/obscura-aarch64-macos.tar.gz";
+      sha256 = "sha256-LQS/g94TCX2HJRwXDqaViGuDDVe6RAdy+ALFsX9i5pQ=";
     };
   };
   obscura-browser-bin-darwin-x64 = {
     pname = "obscura-browser-bin-darwin-x64";
-    version = "v0.2.7";
+    version = "v0.2.8";
     src = fetchTarball {
-      url = "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.7/obscura-x86_64-macos.tar.gz";
-      sha256 = "sha256-TgHB3kY02qGNJR6q+1ooa2Uz9IR8/MPeCGZUprCpgac=";
+      url = "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.8/obscura-x86_64-macos.tar.gz";
+      sha256 = "sha256-UyqTHTrvLYxmTMLEe11EPpT+VAqqNBLKygurLGEIRz8=";
     };
   };
   obscura-browser-bin-linux-arm64 = {
     pname = "obscura-browser-bin-linux-arm64";
-    version = "v0.2.7";
+    version = "v0.2.8";
     src = fetchTarball {
-      url = "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.7/obscura-aarch64-linux.tar.gz";
-      sha256 = "sha256-1a7753l54yyJbxRlLKFGtSTt83waHQHV+A9bmNsS/QQ=";
+      url = "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.8/obscura-aarch64-linux.tar.gz";
+      sha256 = "sha256-snSLeDYEZQxsahDMkrjwR8iTvzVc7809d09nPdpAByA=";
     };
   };
   obscura-browser-bin-linux-x64 = {
     pname = "obscura-browser-bin-linux-x64";
-    version = "v0.2.7";
+    version = "v0.2.8";
     src = fetchTarball {
-      url = "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.7/obscura-x86_64-linux.tar.gz";
-      sha256 = "sha256-Tfkw368MYe1tQyov5IREzaY7i/oRRpKNdeUggDvkwTg=";
+      url = "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.8/obscura-x86_64-linux.tar.gz";
+      sha256 = "sha256-QpRIq+PTdcI908Jxu+8Ki5DwP6iPQdZ50RDHL+CDuuo=";
     };
   };
 }

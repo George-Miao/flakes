@@ -24,13 +24,13 @@
   };
   kicad-mcp = {
     pname = "kicad-mcp";
-    version = "v2.9.0";
+    version = "v2.10.0";
     src = fetchFromGitHub {
       owner = "mixelpixx";
       repo = "KiCAD-MCP-Server";
-      rev = "v2.9.0";
+      rev = "v2.10.0";
       fetchSubmodules = false;
-      sha256 = "sha256-Y8mDi6i0lav9QK0/4fuPb0fEYHfZ+0bx933+j4HTa8E=";
+      sha256 = "sha256-d8g/8MCHeLFMtqzls7ir3zyRxrah0/bxHoXDOv1NjnI=";
     };
   };
   kicad-skip = {
