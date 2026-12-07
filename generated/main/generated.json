@@ -129,11 +129,11 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "sha256": "sha256-hoNYY+agM/2CEMbubRvAzRawlRcjXZ6wyN0YqHF9/tI=",
+            "sha256": "sha256-IHmo6qvDJLM1Q1zTk6V6XXLxWG8ZDuO4K+C5hS5l86c=",
             "type": "tarball",
-            "url": "https://github.com/verus-lang/verus/releases/download/release%2F0.2026.11.29.f823b28/verus-0.2026.11.29.f823b28-arm64-macos.zip"
+            "url": "https://github.com/verus-lang/verus/releases/download/release%2F0.2026.12.06.d8ac11a/verus-0.2026.12.06.d8ac11a-arm64-macos.zip"
         },
-        "version": "0.2026.11.29.f823b28"
+        "version": "0.2026.12.06.d8ac11a"
     },
     "verus-darwin-x64": {
         "cargoLock": null,
@@ -143,11 +143,11 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "sha256": "sha256-O30pkJE0e2cq+DWDYJ9f1v/07EH40r+798YiOfw3dSs=",
+            "sha256": "sha256-oqWpJSbLIZ5AFKIIh5vC8r9n6gBBJX7oD3gp+/CnykQ=",
             "type": "tarball",
-            "url": "https://github.com/verus-lang/verus/releases/download/release%2F0.2026.11.29.f823b28/verus-0.2026.11.29.f823b28-x86-macos.zip"
+            "url": "https://github.com/verus-lang/verus/releases/download/release%2F0.2026.12.06.d8ac11a/verus-0.2026.12.06.d8ac11a-x86-macos.zip"
         },
-        "version": "0.2026.11.29.f823b28"
+        "version": "0.2026.12.06.d8ac11a"
     },
     "verus-linux-x64": {
         "cargoLock": null,
@@ -157,11 +157,11 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "sha256": "sha256-vorUeAVprdTc8hF1yOEWZMS5VggPdYG78HgX1lKjqmE=",
+            "sha256": "sha256-/0YdeHPX8zSj0FCkulcZcea0ZdRuMZmno0F6wUXgaxc=",
             "type": "tarball",
-            "url": "https://github.com/verus-lang/verus/releases/download/release%2F0.2026.11.29.f823b28/verus-0.2026.11.29.f823b28-x86-linux.zip"
+            "url": "https://github.com/verus-lang/verus/releases/download/release%2F0.2026.12.06.d8ac11a/verus-0.2026.12.06.d8ac11a-x86-linux.zip"
         },
-        "version": "0.2026.11.29.f823b28"
+        "version": "0.2026.12.06.d8ac11a"
     },
     "verusfmt": {
         "cargoLock": null,
