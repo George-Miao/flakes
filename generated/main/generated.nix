@@ -98,13 +98,13 @@
   };
   verusfmt = {
     pname = "verusfmt";
-    version = "v0.7.4";
+    version = "v0.7.5";
     src = fetchFromGitHub {
       owner = "verus-lang";
       repo = "verusfmt";
-      rev = "v0.7.4";
+      rev = "v0.7.5";
       fetchSubmodules = false;
-      sha256 = "sha256-Zaw90tm6R8hhcwLGyotNmoW86ZHQPmn/iqJvHqxXCbM=";
+      sha256 = "sha256-CppUQ8Xjs8u92kSe7PC/oWXU7ug71kGVot+nidz6R/c=";
     };
   };
   xcharter = {

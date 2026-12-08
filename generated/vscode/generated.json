@@ -7,11 +7,11 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "sha256": "sha256-P0f84UB9of/3mGUoepbgTs0JAXNvPNgRCsPWY152S8k=",
+            "sha256": "sha256-amnjmaphzFNZLpOLCEuaVfitY1+now4tMlpCa17Zm6g=",
             "type": "tarball",
-            "url": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/8d578c35358882e1372cc5bd96e1c3e4fdc28525/VSCode-darwin-arm64.zip"
+            "url": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/VSCode-darwin-arm64.zip"
         },
-        "version": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/8d578c35358882e1372cc5bd96e1c3e4fdc28525/VSCode-darwin-arm64.zip"
+        "version": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/VSCode-darwin-arm64.zip"
     },
     "vscode-darwin-arm64-stable": {
         "cargoLock": null,
@@ -35,11 +35,11 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "sha256": "sha256-5eu+WVTH83gfhUKHr9sZejgl2fgFoou9JwpNuAeFExU=",
+            "sha256": "sha256-Pzh3eDFSwPITYXR12UQSRmkOG66ZBQFnzkJznAZ0KoE=",
             "type": "tarball",
-            "url": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/8d578c35358882e1372cc5bd96e1c3e4fdc28525/code-insider-arm64-1796616516.tar.gz"
+            "url": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/code-insider-arm64-1796693941.tar.gz"
         },
-        "version": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/8d578c35358882e1372cc5bd96e1c3e4fdc28525/code-insider-arm64-1796616516.tar.gz"
+        "version": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/code-insider-arm64-1796693941.tar.gz"
     },
     "vscode-linux-arm64-stable": {
         "cargoLock": null,
@@ -63,11 +63,11 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "sha256": "sha256-pL++tPiAMMJQ2y+n+sYDeqjntJZR/fngajfzXFq34g8=",
+            "sha256": "sha256-+AduhORJBICx0V8QS3az5DzS/Fm+vzLP0htLrBLOCwU=",
             "type": "tarball",
-            "url": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/8d578c35358882e1372cc5bd96e1c3e4fdc28525/code-insider-x64-1796616546.tar.gz"
+            "url": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/code-insider-x64-1796693968.tar.gz"
         },
-        "version": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/8d578c35358882e1372cc5bd96e1c3e4fdc28525/code-insider-x64-1796616546.tar.gz"
+        "version": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/code-insider-x64-1796693968.tar.gz"
     },
     "vscode-linux-x64-stable": {
         "cargoLock": null,

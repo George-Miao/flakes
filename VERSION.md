@@ -8,20 +8,21 @@ Packages are sorted by their latest update, newest first.
 
 | Package name | Platform | Version | Last updated |
 | --- | --- | --- | --- |
+| verusfmt |  | v0.7.5 | 2026-12-08 16:35:59 UTC |
+| oh-my-pi | darwin-arm64 | v19.4.9 | 2026-12-08 16:35:59 UTC |
+|  | darwin-x64 | v19.4.9 | 2026-12-08 16:35:59 UTC |
+|  | linux-arm64 | v19.4.9 | 2026-12-08 16:35:59 UTC |
+|  | linux-x64 | v19.4.9 | 2026-12-08 16:35:59 UTC |
+| orca | darwin-arm64 | v1.4.299 | 2026-12-08 16:35:59 UTC |
+|  | darwin-x64 | v1.4.299 | 2026-12-08 16:35:59 UTC |
+|  | linux-arm64 | v1.4.299 | 2026-12-08 16:35:59 UTC |
+|  | linux-x64 | v1.4.299 | 2026-12-08 16:35:59 UTC |
+| vscode-insider | darwin-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/VSCode-darwin-arm64.zip | 2026-12-08 16:35:59 UTC |
+|  | linux-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/code-insider-arm64-1796693941.tar.gz | 2026-12-08 16:35:59 UTC |
+|  | linux-x64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/code-insider-x64-1796693968.tar.gz | 2026-12-08 16:35:59 UTC |
 | verus | darwin-arm64 | 0.2026.12.06.d8ac11a | 2026-12-07 16:55:48 UTC |
 |  | darwin-x64 | 0.2026.12.06.d8ac11a | 2026-12-07 16:55:48 UTC |
 |  | linux-x64 | 0.2026.12.06.d8ac11a | 2026-12-07 16:55:48 UTC |
-| oh-my-pi | darwin-arm64 | v19.4.8 | 2026-12-07 16:55:48 UTC |
-|  | darwin-x64 | v19.4.8 | 2026-12-07 16:55:48 UTC |
-|  | linux-arm64 | v19.4.8 | 2026-12-07 16:55:48 UTC |
-|  | linux-x64 | v19.4.8 | 2026-12-07 16:55:48 UTC |
-| orca | darwin-arm64 | v1.4.295 | 2026-12-07 16:55:48 UTC |
-|  | darwin-x64 | v1.4.295 | 2026-12-07 16:55:48 UTC |
-|  | linux-arm64 | v1.4.295 | 2026-12-07 16:55:48 UTC |
-|  | linux-x64 | v1.4.295 | 2026-12-07 16:55:48 UTC |
-| vscode-insider | darwin-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/8d578c35358882e1372cc5bd96e1c3e4fdc28525/VSCode-darwin-arm64.zip | 2026-12-07 16:55:48 UTC |
-|  | linux-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/8d578c35358882e1372cc5bd96e1c3e4fdc28525/code-insider-arm64-1796616516.tar.gz | 2026-12-07 16:55:48 UTC |
-|  | linux-x64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/8d578c35358882e1372cc5bd96e1c3e4fdc28525/code-insider-x64-1796616546.tar.gz | 2026-12-07 16:55:48 UTC |
 | computer-use-linux-aarch64 |  | v0.7.67 | 2026-12-03 04:52:11 UTC |
 | computer-use-linux-cosmic-aarch64 |  | v0.7.67 | 2026-12-03 04:52:11 UTC |
 | computer-use-linux-cosmic-x86_64 |  | v0.7.67 | 2026-12-03 04:52:11 UTC |
@@ -46,6 +47,5 @@ Packages are sorted by their latest update, newest first.
 | breezex-black |  | v2.0.1 | 2026-10-30 01:26:45 UTC |
 | breezex-dark |  | v2.0.1 | 2026-10-30 01:26:45 UTC |
 | breezex-light |  | v2.0.1 | 2026-10-30 01:26:45 UTC |
-| verusfmt |  | v0.7.4 | 2026-09-26 09:52:09 UTC |
 | nordic-wallpaper |  | 7a8e3bcabafbefd1c5b19229841b9bf377a4b765 | 2026-08-11 03:03:28 UTC |
 | pop-wallpaper |  | f79c2e | 2026-08-11 03:03:28 UTC |
