@@ -8,50 +8,50 @@
 {
   vscode-darwin-arm64-insider = {
     pname = "vscode-darwin-arm64-insider";
-    version = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/VSCode-darwin-arm64.zip";
+    version = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/99e24a41a4091b3b7526dfea3b3fdca96596a074/VSCode-darwin-arm64.zip";
     src = fetchTarball {
-      url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/VSCode-darwin-arm64.zip";
-      sha256 = "sha256-amnjmaphzFNZLpOLCEuaVfitY1+now4tMlpCa17Zm6g=";
+      url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/99e24a41a4091b3b7526dfea3b3fdca96596a074/VSCode-darwin-arm64.zip";
+      sha256 = "sha256-kjlwFmeaIgU5dqkU+vRLMCYessN5yZI7YR+sNdYNF3Q=";
     };
   };
   vscode-darwin-arm64-stable = {
     pname = "vscode-darwin-arm64-stable";
-    version = "https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/VSCode-darwin-arm64.zip";
+    version = "https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/VSCode-darwin-arm64.zip";
     src = fetchTarball {
-      url = "https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/VSCode-darwin-arm64.zip";
-      sha256 = "sha256-pTdQPjsXKxN1OEsPd5WJspW4u4NSth0WOZ2bri1HlHA=";
+      url = "https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/VSCode-darwin-arm64.zip";
+      sha256 = "sha256-DSlyJNzef92pHRN7HFv447Y4n6RyYt1q5U6GmnbovIM=";
     };
   };
   vscode-linux-arm64-insider = {
     pname = "vscode-linux-arm64-insider";
-    version = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/code-insider-arm64-1796693941.tar.gz";
+    version = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/99e24a41a4091b3b7526dfea3b3fdca96596a074/code-insider-arm64-1796837695.tar.gz";
     src = fetchTarball {
-      url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/code-insider-arm64-1796693941.tar.gz";
-      sha256 = "sha256-Pzh3eDFSwPITYXR12UQSRmkOG66ZBQFnzkJznAZ0KoE=";
+      url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/99e24a41a4091b3b7526dfea3b3fdca96596a074/code-insider-arm64-1796837695.tar.gz";
+      sha256 = "sha256-EO5rZZLt7DZJcPjZfTCbbuQLT0p/mL9prToOM1rBDIo=";
     };
   };
   vscode-linux-arm64-stable = {
     pname = "vscode-linux-arm64-stable";
-    version = "https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/code-stable-arm64-1796167478.tar.gz";
+    version = "https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code-stable-arm64-1796795932.tar.gz";
     src = fetchTarball {
-      url = "https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/code-stable-arm64-1796167478.tar.gz";
-      sha256 = "sha256-djiF81vh+4TepN7byiKtQtNz4EK8D6GJSqw+1Uhm5Z0=";
+      url = "https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code-stable-arm64-1796795932.tar.gz";
+      sha256 = "sha256-gBy80h5YWl6t/JotuJwQgZMXhkwu23baATjp+SqCj1Q=";
     };
   };
   vscode-linux-x64-insider = {
     pname = "vscode-linux-x64-insider";
-    version = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/code-insider-x64-1796693968.tar.gz";
+    version = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/99e24a41a4091b3b7526dfea3b3fdca96596a074/code-insider-x64-1796837710.tar.gz";
     src = fetchTarball {
-      url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/code-insider-x64-1796693968.tar.gz";
-      sha256 = "sha256-+AduhORJBICx0V8QS3az5DzS/Fm+vzLP0htLrBLOCwU=";
+      url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/99e24a41a4091b3b7526dfea3b3fdca96596a074/code-insider-x64-1796837710.tar.gz";
+      sha256 = "sha256-fZMGZACNe9ocd7KRuwX6pC6p3c0O5w6IJw4grlfr8eQ=";
     };
   };
   vscode-linux-x64-stable = {
     pname = "vscode-linux-x64-stable";
-    version = "https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/code-stable-x64-1796167592.tar.gz";
+    version = "https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code-stable-x64-1796795888.tar.gz";
     src = fetchTarball {
-      url = "https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/code-stable-x64-1796167592.tar.gz";
-      sha256 = "sha256-JNQF44vEkG9wFaCC+GufPPxNJtSAHupGImZZleFJm/E=";
+      url = "https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code-stable-x64-1796795888.tar.gz";
+      sha256 = "sha256-FlMKw1N2CurKLyDfzSgwNA0sc6+K8Hr9POgqQjHtWws=";
     };
   };
 }
