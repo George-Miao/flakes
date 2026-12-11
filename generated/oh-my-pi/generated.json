@@ -8,11 +8,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-7RQcECEkINVLVkjbiqZGTG5FeEvo53PKzi9ttimaJoI=",
+            "sha256": "sha256-Gu2Xj7/4/o5zXwvllXS+FO2XMQN9/OCcFslHDKl0QB8=",
             "type": "url",
-            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/omp-darwin-arm64"
+            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.5.1/omp-darwin-arm64"
         },
-        "version": "v19.4.9"
+        "version": "v19.5.1"
     },
     "oh-my-pi-darwin-x64": {
         "cargoLock": null,
@@ -23,11 +23,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-UtKy5tZ4OrLmj4KQaLR+pgxCjBe9VRxpjqOuZ5JNX4I=",
+            "sha256": "sha256-jhhn2tr4bCJJ7xz0JFVyb1BdkgjKBROW2hdBgBOsQpg=",
             "type": "url",
-            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/omp-darwin-x64"
+            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.5.1/omp-darwin-x64"
         },
-        "version": "v19.4.9"
+        "version": "v19.5.1"
     },
     "oh-my-pi-linux-arm64": {
         "cargoLock": null,
@@ -38,11 +38,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-On6XDk4ljPnPLo4NzvdVGqG9p4Uly9vWsEYA3IWXryo=",
+            "sha256": "sha256-DvLdZPPkUL6L2K+uxXR3kpbXw4q/8stDw5PUNNYzLdo=",
             "type": "url",
-            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/omp-linux-arm64"
+            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.5.1/omp-linux-arm64"
         },
-        "version": "v19.4.9"
+        "version": "v19.5.1"
     },
     "oh-my-pi-linux-x64": {
         "cargoLock": null,
@@ -53,10 +53,10 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-x1Yg5HM/tdScstBpDFB1jCWUvOZObDBgS3rcPpy1wVY=",
+            "sha256": "sha256-yH1FUgjiuweH9e3ik4QnKv8LG+gz/jA8xTwNSUqJMUg=",
             "type": "url",
-            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/omp-linux-x64"
+            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.5.1/omp-linux-x64"
         },
-        "version": "v19.4.9"
+        "version": "v19.5.1"
     }
 }

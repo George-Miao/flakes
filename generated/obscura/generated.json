@@ -7,11 +7,11 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "sha256": "sha256-LQS/g94TCX2HJRwXDqaViGuDDVe6RAdy+ALFsX9i5pQ=",
+            "sha256": "sha256-rZelV0CAKEBYEYsKTXO2ShMaxwvahRjdAJXHd24Sg90=",
             "type": "tarball",
-            "url": "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.8/obscura-aarch64-macos.tar.gz"
+            "url": "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-aarch64-macos.tar.gz"
         },
-        "version": "v0.2.8"
+        "version": "v0.2.9"
     },
     "obscura-browser-bin-darwin-x64": {
         "cargoLock": null,
@@ -21,11 +21,11 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "sha256": "sha256-UyqTHTrvLYxmTMLEe11EPpT+VAqqNBLKygurLGEIRz8=",
+            "sha256": "sha256-u0mcS/Ks5ijnpZEE2zTygIHVeIz2JeZ3DWEb7cQb73A=",
             "type": "tarball",
-            "url": "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.8/obscura-x86_64-macos.tar.gz"
+            "url": "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-macos.tar.gz"
         },
-        "version": "v0.2.8"
+        "version": "v0.2.9"
     },
     "obscura-browser-bin-linux-arm64": {
         "cargoLock": null,
@@ -35,11 +35,11 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "sha256": "sha256-snSLeDYEZQxsahDMkrjwR8iTvzVc7809d09nPdpAByA=",
+            "sha256": "sha256-szbwraApJPrxHPug7+3cfCvcIuf7a78AdDSh52srAss=",
             "type": "tarball",
-            "url": "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.8/obscura-aarch64-linux.tar.gz"
+            "url": "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-aarch64-linux.tar.gz"
         },
-        "version": "v0.2.8"
+        "version": "v0.2.9"
     },
     "obscura-browser-bin-linux-x64": {
         "cargoLock": null,
@@ -49,10 +49,10 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "sha256": "sha256-QpRIq+PTdcI908Jxu+8Ki5DwP6iPQdZ50RDHL+CDuuo=",
+            "sha256": "sha256-AURlDfab0jsaLjMhoRkUKRR8ID7QRnILYahD5nt7rXg=",
             "type": "tarball",
-            "url": "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.8/obscura-x86_64-linux.tar.gz"
+            "url": "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-linux.tar.gz"
         },
-        "version": "v0.2.8"
+        "version": "v0.2.9"
     }
 }
