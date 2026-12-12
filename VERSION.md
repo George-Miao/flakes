@@ -8,6 +8,13 @@ Packages are sorted by their latest update, newest first.
 
 | Package name | Platform | Version | Last updated |
 | --- | --- | --- | --- |
+| orca | darwin-arm64 | v1.4.308 | 2026-12-12 20:39:44 UTC |
+|  | darwin-x64 | v1.4.308 | 2026-12-12 20:39:44 UTC |
+|  | linux-arm64 | v1.4.308 | 2026-12-12 20:39:44 UTC |
+|  | linux-x64 | v1.4.308 | 2026-12-12 20:39:44 UTC |
+| vscode-insider | darwin-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/fe7fbeb4f45333484fdc51dac4c1a2b532cb33a2/VSCode-darwin-arm64.zip | 2026-12-12 20:39:44 UTC |
+|  | linux-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/fe7fbeb4f45333484fdc51dac4c1a2b532cb33a2/code-insider-arm64-1797045930.tar.gz | 2026-12-12 20:39:44 UTC |
+|  | linux-x64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/fe7fbeb4f45333484fdc51dac4c1a2b532cb33a2/code-insider-x64-1797045986.tar.gz | 2026-12-12 20:39:44 UTC |
 | computer-use-linux-aarch64 |  | v0.7.68 | 2026-12-11 21:55:00 UTC |
 | computer-use-linux-cosmic-aarch64 |  | v0.7.68 | 2026-12-11 21:55:00 UTC |
 | computer-use-linux-cosmic-x86_64 |  | v0.7.68 | 2026-12-11 21:55:00 UTC |
@@ -22,13 +29,6 @@ Packages are sorted by their latest update, newest first.
 |  | darwin-x64 | v19.5.1 | 2026-12-11 21:55:00 UTC |
 |  | linux-arm64 | v19.5.1 | 2026-12-11 21:55:00 UTC |
 |  | linux-x64 | v19.5.1 | 2026-12-11 21:55:00 UTC |
-| orca | darwin-arm64 | v1.4.306 | 2026-12-11 21:55:00 UTC |
-|  | darwin-x64 | v1.4.306 | 2026-12-11 21:55:00 UTC |
-|  | linux-arm64 | v1.4.306 | 2026-12-11 21:55:00 UTC |
-|  | linux-x64 | v1.4.306 | 2026-12-11 21:55:00 UTC |
-| vscode-insider | darwin-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/20d998eddb6e754209acfd380463fa0567ac93c2/VSCode-darwin-arm64.zip | 2026-12-11 21:55:00 UTC |
-|  | linux-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/20d998eddb6e754209acfd380463fa0567ac93c2/code-insider-arm64-1796981109.tar.gz | 2026-12-11 21:55:00 UTC |
-|  | linux-x64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/20d998eddb6e754209acfd380463fa0567ac93c2/code-insider-x64-1796981203.tar.gz | 2026-12-11 21:55:00 UTC |
 | vscode | darwin-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/VSCode-darwin-arm64.zip | 2026-12-09 18:53:20 UTC |
 |  | linux-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code-stable-arm64-1796795932.tar.gz | 2026-12-09 18:53:20 UTC |
 |  | linux-x64 | https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code-stable-x64-1796795888.tar.gz | 2026-12-09 18:53:20 UTC |
