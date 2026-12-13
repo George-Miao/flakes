@@ -8,14 +8,14 @@ Packages are sorted by their latest update, newest first.
 
 | Package name | Platform | Version | Last updated |
 | --- | --- | --- | --- |
+| orca | darwin-arm64 | v1.4.309 | 2026-12-13 19:54:04 UTC |
+|  | darwin-x64 | v1.4.309 | 2026-12-13 19:54:04 UTC |
+|  | linux-arm64 | v1.4.309 | 2026-12-13 19:54:04 UTC |
+|  | linux-x64 | v1.4.309 | 2026-12-13 19:54:04 UTC |
 | oh-my-pi | darwin-arm64 | v19.6.0 | 2026-12-13 04:34:51 UTC |
 |  | darwin-x64 | v19.6.0 | 2026-12-13 04:34:51 UTC |
 |  | linux-arm64 | v19.6.0 | 2026-12-13 04:34:51 UTC |
 |  | linux-x64 | v19.6.0 | 2026-12-13 04:34:51 UTC |
-| orca | darwin-arm64 | v1.4.308 | 2026-12-12 20:39:44 UTC |
-|  | darwin-x64 | v1.4.308 | 2026-12-12 20:39:44 UTC |
-|  | linux-arm64 | v1.4.308 | 2026-12-12 20:39:44 UTC |
-|  | linux-x64 | v1.4.308 | 2026-12-12 20:39:44 UTC |
 | vscode-insider | darwin-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/fe7fbeb4f45333484fdc51dac4c1a2b532cb33a2/VSCode-darwin-arm64.zip | 2026-12-12 20:39:44 UTC |
 |  | linux-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/fe7fbeb4f45333484fdc51dac4c1a2b532cb33a2/code-insider-arm64-1797045930.tar.gz | 2026-12-12 20:39:44 UTC |
 |  | linux-x64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/fe7fbeb4f45333484fdc51dac4c1a2b532cb33a2/code-insider-x64-1797045986.tar.gz | 2026-12-12 20:39:44 UTC |
