@@ -17,6 +17,11 @@ def git(*args):
 
 
 def package_platform(name):
+    match = re.fullmatch(r"(computer-use-linux(?:-.+)?)-(x86_64|aarch64)", name)
+    if match:
+        package, architecture = match.groups()
+        return package, "linux-x64" if architecture == "x86_64" else "linux-arm64"
+
     match = re.fullmatch(r"(.+)-(linux|darwin)(?:-(x64|arm64))?(?:-(stable|insider))?", name)
     if match is None:
         return name, ""
@@ -48,7 +53,8 @@ def update_times(path, entries, labels, previous, now):
     times = {}
     pending = set()
     for name, entry in entries.items():
-        old = previous.get(labels[name])
+        # Earlier reports listed unrecognized platforms under the full source name.
+        old = previous.get(labels[name]) or previous.get((name, ""))
         if old is not None and old[0] == entry["version"]:
             times[name] = old[1]
         else:
