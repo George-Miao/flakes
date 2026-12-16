@@ -22,12 +22,12 @@ Packages are sorted by their latest update, newest first.
 | vscode-insider | darwin-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/29995c8b2db54a35ddb7b6c1fef20e4238828481/VSCode-darwin-arm64.zip | 2026-12-14 22:22:42 UTC |
 |  | linux-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/29995c8b2db54a35ddb7b6c1fef20e4238828481/code-insider-arm64-1797251672.tar.gz | 2026-12-14 22:22:42 UTC |
 |  | linux-x64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/29995c8b2db54a35ddb7b6c1fef20e4238828481/code-insider-x64-1797251690.tar.gz | 2026-12-14 22:22:42 UTC |
-| computer-use-linux-aarch64 |  | v0.7.68 | 2026-12-11 21:55:00 UTC |
-| computer-use-linux-cosmic-aarch64 |  | v0.7.68 | 2026-12-11 21:55:00 UTC |
-| computer-use-linux-cosmic-x86_64 |  | v0.7.68 | 2026-12-11 21:55:00 UTC |
-| computer-use-linux-indicator-aarch64 |  | v0.7.68 | 2026-12-11 21:55:00 UTC |
-| computer-use-linux-indicator-x86_64 |  | v0.7.68 | 2026-12-11 21:55:00 UTC |
-| computer-use-linux-x86_64 |  | v0.7.68 | 2026-12-11 21:55:00 UTC |
+| computer-use-linux | linux-arm64 | v0.7.68 | 2026-12-11 21:55:00 UTC |
+|  | linux-x64 | v0.7.68 | 2026-12-11 21:55:00 UTC |
+| computer-use-linux-cosmic | linux-arm64 | v0.7.68 | 2026-12-11 21:55:00 UTC |
+|  | linux-x64 | v0.7.68 | 2026-12-11 21:55:00 UTC |
+| computer-use-linux-indicator | linux-arm64 | v0.7.68 | 2026-12-11 21:55:00 UTC |
+|  | linux-x64 | v0.7.68 | 2026-12-11 21:55:00 UTC |
 | obscura-browser-bin | darwin-arm64 | v0.2.9 | 2026-12-11 21:55:00 UTC |
 |  | darwin-x64 | v0.2.9 | 2026-12-11 21:55:00 UTC |
 |  | linux-arm64 | v0.2.9 | 2026-12-11 21:55:00 UTC |
