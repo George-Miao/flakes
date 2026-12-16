@@ -13,8 +13,8 @@ if ((${#configs[@]} == 0)); then
   exit 1
 fi
 
+nvfetcher="$(nix-build '<nixpkgs>' -A nvfetcher --no-out-link)"
 for config in "${configs[@]}"; do
-  unit="$(basename "$config" .toml)"
-  nix-shell -p nvfetcher --command \
-    "nvfetcher -v --keep-going -c $config -o generated/$unit"
+  unit="${config#nvfetcher/}"
+  "$nvfetcher/bin/nvfetcher" -v --keep-going -c "$config" -o "generated/${unit%.toml}"
 done
