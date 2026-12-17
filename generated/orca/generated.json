@@ -10,7 +10,7 @@
             "name": null,
             "sha256": "sha256-8GJkIqOpieI1fHHgztT7mgB3PLOdU8KKTDtOMkRZbe8=",
             "type": "url",
-            "url": "https://github.com/stablyai/orca/releases/latest/download/orca-macos-arm64.dmg"
+            "url": "https://github.com/stablyai/orca/releases/download/v1.4.312/orca-macos-arm64.dmg"
         },
         "version": "v1.4.312"
     },
@@ -25,7 +25,7 @@
             "name": null,
             "sha256": "sha256-IzIB6McF4jg/Uqq+RahntOyeTApmuSndxAQrySuKdQo=",
             "type": "url",
-            "url": "https://github.com/stablyai/orca/releases/latest/download/orca-macos-x64.dmg"
+            "url": "https://github.com/stablyai/orca/releases/download/v1.4.312/orca-macos-x64.dmg"
         },
         "version": "v1.4.312"
     },
@@ -40,7 +40,7 @@
             "name": null,
             "sha256": "sha256-2HK+RLzK23wyRlrlUC15/3BqxlWe20AG72CcmrqvNFA=",
             "type": "url",
-            "url": "https://github.com/stablyai/orca/releases/latest/download/orca-linux-arm64.AppImage"
+            "url": "https://github.com/stablyai/orca/releases/download/v1.4.312/orca-linux-arm64.AppImage"
         },
         "version": "v1.4.312"
     },
@@ -55,7 +55,7 @@
             "name": null,
             "sha256": "sha256-bd8Kek4vABIxAzkuFyAneirtkv6Uyv46y4261aSej3I=",
             "type": "url",
-            "url": "https://github.com/stablyai/orca/releases/latest/download/orca-linux.AppImage"
+            "url": "https://github.com/stablyai/orca/releases/download/v1.4.312/orca-linux.AppImage"
         },
         "version": "v1.4.312"
     }
