@@ -145,7 +145,7 @@ rec {
   vscode = withGenerated vscodePackage;
 
   vericert = final: prev: {
-    vericert = (prev.callPackage ./generated.nix { }).main.vericert;
+    vericert = inputs.vericert.packages.${prev.stdenv.hostPlatform.system}.vericert;
   };
 
   wallpaper = withGenerated wallpaperPackage;
