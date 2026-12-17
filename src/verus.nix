@@ -14,7 +14,7 @@ let
     """
 
     import argparse
-    import subprocess
+    import os
 
     parser = argparse.ArgumentParser()
     subparsers = parser.add_subparsers()
@@ -23,15 +23,17 @@ let
     parser_toolchain = subparsers.add_parser("toolchain")
     parser_toolchain.add_argument("toolchain")
     parser_run = subparsers.add_parser("run")
-    parser_run.add_argument("run", nargs="*")
+    parser_run.add_argument("run_toolchain")
+    parser_run.add_argument("command")
+    parser_run.add_argument("args", nargs=argparse.REMAINDER)
     args = parser.parse_args()
 
     if "show" in args and args.show == "active-toolchain":
         print("${toolchain}")
     elif "toolchain" in args and args.toolchain == "list":
         print("${toolchain}")
-    elif "run" in args:
-        subprocess.run(args.run[1:])
+    elif "command" in args:
+        os.execvp(args.command, [args.command, *args.args])
   '';
   rustup = writeTextFile {
     name = "rustup";
