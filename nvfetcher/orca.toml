@@ -3,16 +3,16 @@
 
 [orca-bin-linux-x64]
 src.github = "stablyai/orca"
-fetch.url = "https://github.com/stablyai/orca/releases/latest/download/orca-linux.AppImage"
+fetch.url = "https://github.com/stablyai/orca/releases/download/$ver/orca-linux.AppImage"
 
 [orca-bin-linux-arm64]
 src.github = "stablyai/orca"
-fetch.url = "https://github.com/stablyai/orca/releases/latest/download/orca-linux-arm64.AppImage"
+fetch.url = "https://github.com/stablyai/orca/releases/download/$ver/orca-linux-arm64.AppImage"
 
 [orca-bin-darwin-x64]
 src.github = "stablyai/orca"
-fetch.url = "https://github.com/stablyai/orca/releases/latest/download/orca-macos-x64.dmg"
+fetch.url = "https://github.com/stablyai/orca/releases/download/$ver/orca-macos-x64.dmg"
 
 [orca-bin-darwin-arm64]
 src.github = "stablyai/orca"
-fetch.url = "https://github.com/stablyai/orca/releases/latest/download/orca-macos-arm64.dmg"
+fetch.url = "https://github.com/stablyai/orca/releases/download/$ver/orca-macos-arm64.dmg"
