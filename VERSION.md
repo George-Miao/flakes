@@ -8,14 +8,14 @@ Packages are sorted by their latest update, newest first.
 
 | Package name | Platform | Version | Last updated |
 | --- | --- | --- | --- |
-| oh-my-pi | darwin-arm64 | v19.8.4 | 2026-12-19 10:41:40 UTC |
-|  | darwin-x64 | v19.8.4 | 2026-12-19 10:41:40 UTC |
-|  | linux-arm64 | v19.8.4 | 2026-12-19 10:41:40 UTC |
-|  | linux-x64 | v19.8.4 | 2026-12-19 10:41:40 UTC |
-| orca | darwin-arm64 | v1.4.314 | 2026-12-19 10:41:40 UTC |
-|  | darwin-x64 | v1.4.314 | 2026-12-19 10:41:40 UTC |
-|  | linux-arm64 | v1.4.314 | 2026-12-19 10:41:40 UTC |
-|  | linux-x64 | v1.4.314 | 2026-12-19 10:41:40 UTC |
+| oh-my-pi | darwin-arm64 | v19.8.6 | 2026-12-20 10:46:43 UTC |
+|  | darwin-x64 | v19.8.6 | 2026-12-20 10:46:43 UTC |
+|  | linux-arm64 | v19.8.6 | 2026-12-20 10:46:43 UTC |
+|  | linux-x64 | v19.8.6 | 2026-12-20 10:46:43 UTC |
+| orca | darwin-arm64 | v1.4.316 | 2026-12-20 10:46:43 UTC |
+|  | darwin-x64 | v1.4.316 | 2026-12-20 10:46:43 UTC |
+|  | linux-arm64 | v1.4.316 | 2026-12-20 10:46:43 UTC |
+|  | linux-x64 | v1.4.316 | 2026-12-20 10:46:43 UTC |
 | vscode-insider | darwin-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/c8a9e84ff2ee7145a054e64601e1e08d43ac3951/VSCode-darwin-arm64.zip | 2026-12-19 10:41:40 UTC |
 |  | linux-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/c8a9e84ff2ee7145a054e64601e1e08d43ac3951/code-insider-arm64-1797639226.tar.gz | 2026-12-19 10:41:40 UTC |
 |  | linux-x64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/c8a9e84ff2ee7145a054e64601e1e08d43ac3951/code-insider-x64-1797639268.tar.gz | 2026-12-19 10:41:40 UTC |
