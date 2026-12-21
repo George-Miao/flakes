@@ -8,6 +8,10 @@ Packages are sorted by their latest update, newest first.
 
 | Package name | Platform | Version | Last updated |
 | --- | --- | --- | --- |
+| tern | darwin-arm64 | https://dl.stencil.so/builds/tern/20261220-234644-5803524/Tern-1.0.1-macos-arm64.zip | 2026-12-21 21:23:32 UTC |
+|  | darwin-x64 | https://dl.stencil.so/builds/tern/20261220-234644-5803524/Tern-1.0.1-macos-x86_64.zip | 2026-12-21 21:23:32 UTC |
+|  | linux-arm64 | https://dl.stencil.so/builds/tern/20261220-234644-5803524/Tern-1.0.1-linux-arm64.tar.gz | 2026-12-21 21:23:32 UTC |
+|  | linux-x64 | https://dl.stencil.so/builds/tern/20261220-234644-5803524/Tern-1.0.1-linux-x86_64.tar.gz | 2026-12-21 21:23:32 UTC |
 | computer-use-linux | linux-arm64 | v0.7.73 | 2026-12-21 12:54:53 UTC |
 |  | linux-x64 | v0.7.73 | 2026-12-21 12:54:53 UTC |
 | computer-use-linux-cosmic | linux-arm64 | v0.7.73 | 2026-12-21 12:54:53 UTC |
