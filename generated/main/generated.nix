@@ -74,26 +74,26 @@
   };
   verus-darwin-arm64 = {
     pname = "verus-darwin-arm64";
-    version = "0.2026.12.13.c2ee748";
+    version = "0.2026.12.20.7c69201";
     src = fetchTarball {
-      url = "https://github.com/verus-lang/verus/releases/download/release%2F0.2026.12.13.c2ee748/verus-0.2026.12.13.c2ee748-arm64-macos.zip";
-      sha256 = "sha256-KVafqaYPBp0Z5B6Sgm127CWKSZ61N9U7LAB5CwiVnA8=";
+      url = "https://github.com/verus-lang/verus/releases/download/release%2F0.2026.12.20.7c69201/verus-0.2026.12.20.7c69201-arm64-macos.zip";
+      sha256 = "sha256-SfsUx9m3n1+uHa7W97Auz+x3gSZkqirpmLOf9/YXbsw=";
     };
   };
   verus-darwin-x64 = {
     pname = "verus-darwin-x64";
-    version = "0.2026.12.13.c2ee748";
+    version = "0.2026.12.20.7c69201";
     src = fetchTarball {
-      url = "https://github.com/verus-lang/verus/releases/download/release%2F0.2026.12.13.c2ee748/verus-0.2026.12.13.c2ee748-x86-macos.zip";
-      sha256 = "sha256-xS+m86i0g7ufFFy7+gLXztzAX7eO9DRX5NSP6+YsdzY=";
+      url = "https://github.com/verus-lang/verus/releases/download/release%2F0.2026.12.20.7c69201/verus-0.2026.12.20.7c69201-x86-macos.zip";
+      sha256 = "sha256-TNetHy0wp0UYhH21xaa4tas1lRVHfYMKSARhOfS+0dQ=";
     };
   };
   verus-linux-x64 = {
     pname = "verus-linux-x64";
-    version = "0.2026.12.13.c2ee748";
+    version = "0.2026.12.20.7c69201";
     src = fetchTarball {
-      url = "https://github.com/verus-lang/verus/releases/download/release%2F0.2026.12.13.c2ee748/verus-0.2026.12.13.c2ee748-x86-linux.zip";
-      sha256 = "sha256-omtfw/x1kzRUwiTkFeX+03YXXDQ90w8cmpnWN8cvfmM=";
+      url = "https://github.com/verus-lang/verus/releases/download/release%2F0.2026.12.20.7c69201/verus-0.2026.12.20.7c69201-x86-linux.zip";
+      sha256 = "sha256-+LoUNM4EI4JFPWptSbWBo6wgapLP+DgdVMxbeiurIgA=";
     };
   };
   verusfmt = {

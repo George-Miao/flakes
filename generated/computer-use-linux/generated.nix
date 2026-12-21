@@ -8,50 +8,50 @@
 {
   computer-use-linux-aarch64 = {
     pname = "computer-use-linux-aarch64";
-    version = "v0.7.72";
+    version = "v0.7.73";
     src = fetchurl {
-      url = "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.72/computer-use-linux-aarch64-unknown-linux-gnu";
-      sha256 = "sha256-8SNBzXgRWX6ApjI1ojZVKyydZBuTfTi9LuOh4Psz0yo=";
+      url = "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.73/computer-use-linux-aarch64-unknown-linux-gnu";
+      sha256 = "sha256-2q6OayI5wZZmUUeNQjq6dAVQ6mOW6B/++aYraRl5FY4=";
     };
   };
   computer-use-linux-cosmic-aarch64 = {
     pname = "computer-use-linux-cosmic-aarch64";
-    version = "v0.7.72";
+    version = "v0.7.73";
     src = fetchurl {
-      url = "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.72/computer-use-linux-cosmic-aarch64-unknown-linux-gnu";
-      sha256 = "sha256-ewt9OCh1VciHTVnsM6V0jnnHCiw8OrCjqiyC+VaTNjU=";
+      url = "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.73/computer-use-linux-cosmic-aarch64-unknown-linux-gnu";
+      sha256 = "sha256-j7fzBtqnbjlVewPt/OW5fPOzi0xf6OSp08lUpe2mh4M=";
     };
   };
   computer-use-linux-cosmic-x86_64 = {
     pname = "computer-use-linux-cosmic-x86_64";
-    version = "v0.7.72";
+    version = "v0.7.73";
     src = fetchurl {
-      url = "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.72/computer-use-linux-cosmic-x86_64-unknown-linux-gnu";
-      sha256 = "sha256-JP14dKQnQGagZepho784Ucvvxo9xKOxINidIsHPivgQ=";
+      url = "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.73/computer-use-linux-cosmic-x86_64-unknown-linux-gnu";
+      sha256 = "sha256-PPPdXAEUgpYrfNUxG8ZGPzSFhhOuIvNEoGOtd13R4bo=";
     };
   };
   computer-use-linux-indicator-aarch64 = {
     pname = "computer-use-linux-indicator-aarch64";
-    version = "v0.7.72";
+    version = "v0.7.73";
     src = fetchurl {
-      url = "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.72/computer-use-linux-indicator-aarch64-unknown-linux-gnu";
-      sha256 = "sha256-rCLXLTn07BSmvY85VD/OK9JJPCC+dOhhicWCsBcY2oo=";
+      url = "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.73/computer-use-linux-indicator-aarch64-unknown-linux-gnu";
+      sha256 = "sha256-+K5X3I0dT0HFvODPJ7MuCjPMrRZOH06mC944tsbZ5l4=";
     };
   };
   computer-use-linux-indicator-x86_64 = {
     pname = "computer-use-linux-indicator-x86_64";
-    version = "v0.7.72";
+    version = "v0.7.73";
     src = fetchurl {
-      url = "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.72/computer-use-linux-indicator-x86_64-unknown-linux-gnu";
-      sha256 = "sha256-IzbbzUweDTOYjoMQS2V4KF/l5Am9QlK1qorvCf3SYMg=";
+      url = "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.73/computer-use-linux-indicator-x86_64-unknown-linux-gnu";
+      sha256 = "sha256-T/7n3aUi36mTzrFHwqYuVrII2i431Ek2/u/qTFyLZ0U=";
     };
   };
   computer-use-linux-x86_64 = {
     pname = "computer-use-linux-x86_64";
-    version = "v0.7.72";
+    version = "v0.7.73";
     src = fetchurl {
-      url = "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.72/computer-use-linux-x86_64-unknown-linux-gnu";
-      sha256 = "sha256-KCB09vgcp31LwZUWUDoz0xuvJpaZ4XA/ql9mcWNZG5Q=";
+      url = "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.73/computer-use-linux-x86_64-unknown-linux-gnu";
+      sha256 = "sha256-zXWGsKzeSMwZX1fZdZJ78A6ReQdYo4WRKEcQlm5nQcw=";
     };
   };
 }

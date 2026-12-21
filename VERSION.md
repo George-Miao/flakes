@@ -8,6 +8,15 @@ Packages are sorted by their latest update, newest first.
 
 | Package name | Platform | Version | Last updated |
 | --- | --- | --- | --- |
+| computer-use-linux | linux-arm64 | v0.7.73 | 2026-12-21 12:54:53 UTC |
+|  | linux-x64 | v0.7.73 | 2026-12-21 12:54:53 UTC |
+| computer-use-linux-cosmic | linux-arm64 | v0.7.73 | 2026-12-21 12:54:53 UTC |
+|  | linux-x64 | v0.7.73 | 2026-12-21 12:54:53 UTC |
+| computer-use-linux-indicator | linux-arm64 | v0.7.73 | 2026-12-21 12:54:53 UTC |
+|  | linux-x64 | v0.7.73 | 2026-12-21 12:54:53 UTC |
+| verus | darwin-arm64 | 0.2026.12.20.7c69201 | 2026-12-21 12:54:53 UTC |
+|  | darwin-x64 | 0.2026.12.20.7c69201 | 2026-12-21 12:54:53 UTC |
+|  | linux-x64 | 0.2026.12.20.7c69201 | 2026-12-21 12:54:53 UTC |
 | oh-my-pi | darwin-arm64 | v19.8.6 | 2026-12-20 10:46:43 UTC |
 |  | darwin-x64 | v19.8.6 | 2026-12-20 10:46:43 UTC |
 |  | linux-arm64 | v19.8.6 | 2026-12-20 10:46:43 UTC |
@@ -22,15 +31,6 @@ Packages are sorted by their latest update, newest first.
 | vscode | darwin-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/stable/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/VSCode-darwin-arm64.zip | 2026-12-19 10:41:40 UTC |
 |  | linux-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/stable/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/code-stable-arm64-1797642897.tar.gz | 2026-12-19 10:41:40 UTC |
 |  | linux-x64 | https://vscode.download.prss.microsoft.com/dbazure/download/stable/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/code-stable-x64-1797643138.tar.gz | 2026-12-19 10:41:40 UTC |
-| computer-use-linux | linux-arm64 | v0.7.72 | 2026-12-16 15:58:09 UTC |
-|  | linux-x64 | v0.7.72 | 2026-12-16 15:58:09 UTC |
-| computer-use-linux-cosmic | linux-arm64 | v0.7.72 | 2026-12-16 15:58:09 UTC |
-|  | linux-x64 | v0.7.72 | 2026-12-16 15:58:09 UTC |
-| computer-use-linux-indicator | linux-arm64 | v0.7.72 | 2026-12-16 15:58:09 UTC |
-|  | linux-x64 | v0.7.72 | 2026-12-16 15:58:09 UTC |
-| verus | darwin-arm64 | 0.2026.12.13.c2ee748 | 2026-12-14 22:22:42 UTC |
-|  | darwin-x64 | 0.2026.12.13.c2ee748 | 2026-12-14 22:22:42 UTC |
-|  | linux-x64 | 0.2026.12.13.c2ee748 | 2026-12-14 22:22:42 UTC |
 | obscura-browser-bin | darwin-arm64 | v0.2.9 | 2026-12-11 21:55:00 UTC |
 |  | darwin-x64 | v0.2.9 | 2026-12-11 21:55:00 UTC |
 |  | linux-arm64 | v0.2.9 | 2026-12-11 21:55:00 UTC |
