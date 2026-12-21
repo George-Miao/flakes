@@ -1,0 +1,15 @@
+[tern-linux-x64]
+src.cmd = '''curl -fsSL 'https://build.stencil.so/api/products/tern/latest/linux-x86_64?channel=stable' | jq -er '.download' '''
+fetch.url = "$ver"
+
+[tern-linux-arm64]
+src.cmd = '''curl -fsSL 'https://build.stencil.so/api/products/tern/latest/linux-arm64?channel=stable' | jq -er '.download' '''
+fetch.url = "$ver"
+
+[tern-darwin-arm64]
+src.cmd = '''curl -fsSL 'https://build.stencil.so/api/products/tern/latest/macos-arm64?channel=stable' | jq -er '.download' '''
+fetch.url = "$ver"
+
+[tern-darwin-x64]
+src.cmd = '''curl -fsSL 'https://build.stencil.so/api/products/tern/latest/macos-x86_64?channel=stable' | jq -er '.download' '''
+fetch.url = "$ver"

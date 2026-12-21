@@ -51,6 +51,12 @@ let
     };
   };
 
+  ternPackage = final: prev: {
+    tern = prev.callPackage ./tern.nix {
+      generated = final._flakesGenerated.tern;
+    };
+  };
+
   orcaPackage = final: prev: {
     orca = prev.callPackage ./orca.nix {
       generated = final._flakesGenerated.orca;
@@ -132,6 +138,7 @@ rec {
     obscuraBrowserPackage
     clashxMetaPackage
     ohMyPiPackage
+    ternPackage
     orcaPackage
     computerUseLinuxPackage
     breezexCursorPackage
@@ -161,6 +168,8 @@ rec {
   clashx-meta = withGenerated clashxMetaPackage;
 
   oh-my-pi = withGenerated ohMyPiPackage;
+
+  tern = withGenerated ternPackage;
 
   orca = withGenerated orcaPackage;
 

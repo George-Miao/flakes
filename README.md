@@ -13,6 +13,7 @@ This repository uses [nvfetcher](https://github.com/berberman/nvfetcher) to trac
 - [ClashX Meta](#clashx-meta)
 - [Obscura Browser](#obscura-browser)
 - [Oh My Pi](#oh-my-pi)
+- [Tern](#tern)
 - [Computer Use Linux](#computer-use-linux)
 - [BreezeX Cursor](#breezex-cursor)
 - [Bluetooth Manager Sidebar](#bluetooth-manager-sidebar)
@@ -104,6 +105,7 @@ You can also use specific overlays for individual packages:
 - `.#overlays.clashx-meta`: includes `clashx-meta` on macOS
 - `.#overlays.obscura-browser`: includes `obscura-browser-bin`
 - `.#overlays.oh-my-pi`: includes `oh-my-pi`
+- `.#overlays.tern`: includes `tern`
 - `.#overlays.orca`: includes `orca`
 - `.#overlays.computer-use-linux`: includes `computer-use-linux` on Linux
 - `.#overlays.breezex-cursor`: includes `breezex-cursor` on Linux
@@ -189,6 +191,18 @@ Output: `.#packages.${system}.oh-my-pi`
 
 An AI coding agent for the terminal. The package installs the `omp` executable
 from the corresponding upstream release artifact.
+
+### [Tern](https://github.com/stencil-hq/tern)
+
+Output: `.#packages.${system}.tern`
+
+A native terminal workspace with persistent sessions, split panes, an editor,
+and browser blocks. The package installs the upstream Linux binaries or the
+macOS application bundle and provides the `tern` command.
+
+Supported systems: `x86_64-linux`, `aarch64-linux`, and `aarch64-darwin`.
+
+On macOS, the application bundle is installed under `Applications/Tern.app`.
 
 ### [Computer Use Linux](https://github.com/agent-sh/computer-use-linux)
 

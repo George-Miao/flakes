@@ -63,6 +63,9 @@
                 oh-my-pi = pkgs.callPackage ./src/oh-my-pi.nix {
                   generated = generated.oh-my-pi;
                 };
+                tern = pkgs.callPackage ./src/tern.nix {
+                  generated = generated.tern;
+                };
                 ns3 = pkgs.callPackage ./src/ns3.nix { };
                 clashx-meta = pkgs.callPackage ./src/clashx-meta.nix { generated = generated.main; };
                 orca = pkgs.callPackage ./src/orca.nix { generated = generated.orca; };
@@ -93,6 +96,7 @@
                   verusfmt
                   verit
                   oh-my-pi
+                  tern
                   ns3
                   orca
                   xcharter
