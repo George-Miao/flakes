@@ -8,34 +8,34 @@
 {
   tern-darwin-arm64 = {
     pname = "tern-darwin-arm64";
-    version = "https://dl.stencil.so/builds/tern/20261220-234644-5803524/Tern-1.0.1-macos-arm64.zip";
+    version = "https://dl.stencil.so/builds/tern/20261222-113618-2d7f515/Tern-1.0.2-macos-arm64.zip";
     src = fetchurl {
-      url = "https://dl.stencil.so/builds/tern/20261220-234644-5803524/Tern-1.0.1-macos-arm64.zip";
-      sha256 = "sha256-zpLZIKitK2jZHB+qIx7rgF/PjTxQ2h36KYgmnfnMpGM=";
+      url = "https://dl.stencil.so/builds/tern/20261222-113618-2d7f515/Tern-1.0.2-macos-arm64.zip";
+      sha256 = "sha256-PCMUZ3bxKszicPsjy9VoLbefjQKiwEewQmtz1YG3k9U=";
     };
   };
   tern-darwin-x64 = {
     pname = "tern-darwin-x64";
-    version = "https://dl.stencil.so/builds/tern/20261220-234644-5803524/Tern-1.0.1-macos-x86_64.zip";
+    version = "https://dl.stencil.so/builds/tern/20261222-113618-2d7f515/Tern-1.0.2-macos-x86_64.zip";
     src = fetchurl {
-      url = "https://dl.stencil.so/builds/tern/20261220-234644-5803524/Tern-1.0.1-macos-x86_64.zip";
-      sha256 = "sha256-TOipyxBWUGjgzw+cbLSxZ3aOA9Pz6E9r0ON8kIIZqs4=";
+      url = "https://dl.stencil.so/builds/tern/20261222-113618-2d7f515/Tern-1.0.2-macos-x86_64.zip";
+      sha256 = "sha256-UKfOex2iPX6Q3Y1fKG1Sg7ibVf02ie3tDVWye3MzB0o=";
     };
   };
   tern-linux-arm64 = {
     pname = "tern-linux-arm64";
-    version = "https://dl.stencil.so/builds/tern/20261220-234644-5803524/Tern-1.0.1-linux-arm64.tar.gz";
+    version = "https://dl.stencil.so/builds/tern/20261222-113618-2d7f515/Tern-1.0.2-linux-arm64.tar.gz";
     src = fetchurl {
-      url = "https://dl.stencil.so/builds/tern/20261220-234644-5803524/Tern-1.0.1-linux-arm64.tar.gz";
-      sha256 = "sha256-ZahguCS7AieFKJh5UlALvOeh6e3gsjkdEX86/75+9PY=";
+      url = "https://dl.stencil.so/builds/tern/20261222-113618-2d7f515/Tern-1.0.2-linux-arm64.tar.gz";
+      sha256 = "sha256-qnbA/ObjytFz0FQuUfeCGu/n6HYwK3urbqRpswJYqJ4=";
     };
   };
   tern-linux-x64 = {
     pname = "tern-linux-x64";
-    version = "https://dl.stencil.so/builds/tern/20261220-234644-5803524/Tern-1.0.1-linux-x86_64.tar.gz";
+    version = "https://dl.stencil.so/builds/tern/20261222-113618-2d7f515/Tern-1.0.2-linux-x86_64.tar.gz";
     src = fetchurl {
-      url = "https://dl.stencil.so/builds/tern/20261220-234644-5803524/Tern-1.0.1-linux-x86_64.tar.gz";
-      sha256 = "sha256-qfRVenGzHYBBJRl0kqe/fIhLm3tZ7EF+lfrjcYFf23E=";
+      url = "https://dl.stencil.so/builds/tern/20261222-113618-2d7f515/Tern-1.0.2-linux-x86_64.tar.gz";
+      sha256 = "sha256-NGXfcuDQF6ykElnilY/edklBXGs4fJDXm1Hfv5K0Bbo=";
     };
   };
 }

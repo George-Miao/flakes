@@ -8,11 +8,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-dVKEjOcg0XfNl87PkOmHWMMpcTaSB69V+OoOd8VMAuk=",
+            "sha256": "sha256-XIYt9Yn/IBb7JArDsogRR/hKgno2eyQXOHy7iYWlubQ=",
             "type": "url",
             "url": "https://github.com/stablyai/orca/releases/latest/download/orca-macos-arm64.dmg"
         },
-        "version": "v1.4.316"
+        "version": "v1.4.319"
     },
     "orca-bin-darwin-x64": {
         "cargoLock": null,
@@ -23,11 +23,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-RvfijkEsUTwT261zTdB1ue9PZ5BrhccxI6vK3lQADgM=",
+            "sha256": "sha256-ljEHY7o5z+R6Ptdtff5PdaFjeswns0gm6/Zr1gA2Y8s=",
             "type": "url",
             "url": "https://github.com/stablyai/orca/releases/latest/download/orca-macos-x64.dmg"
         },
-        "version": "v1.4.316"
+        "version": "v1.4.319"
     },
     "orca-bin-linux-arm64": {
         "cargoLock": null,
@@ -38,11 +38,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-phA62ug5N0XTxdZvvYZrg/NK18TzkfQ/ZeNbO2krTyM=",
+            "sha256": "sha256-FSbe+hvYbcHS8vvScbSqjHZqSsLA8SY6GxWsirc2kME=",
             "type": "url",
             "url": "https://github.com/stablyai/orca/releases/latest/download/orca-linux-arm64.AppImage"
         },
-        "version": "v1.4.316"
+        "version": "v1.4.319"
     },
     "orca-bin-linux-x64": {
         "cargoLock": null,
@@ -53,10 +53,10 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-5yY+cpDViH/u77obEYEMad7b74pNgxIN66x/CzBc2RE=",
+            "sha256": "sha256-4rY2vrHD5c9re1Ov9I39WkLrLPtibEEpM3jFSGcqaVE=",
             "type": "url",
             "url": "https://github.com/stablyai/orca/releases/latest/download/orca-linux.AppImage"
         },
-        "version": "v1.4.316"
+        "version": "v1.4.319"
     }
 }
