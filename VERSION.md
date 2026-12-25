@@ -8,24 +8,27 @@ Packages are sorted by their latest update, newest first.
 
 | Package name | Platform | Version | Last updated |
 | --- | --- | --- | --- |
-| computer-use-linux | linux-arm64 | v0.7.75 | 2026-12-24 12:22:37 UTC |
-|  | linux-x64 | v0.7.75 | 2026-12-24 12:22:37 UTC |
-| computer-use-linux-cosmic | linux-arm64 | v0.7.75 | 2026-12-24 12:22:37 UTC |
-|  | linux-x64 | v0.7.75 | 2026-12-24 12:22:37 UTC |
-| computer-use-linux-indicator | linux-arm64 | v0.7.75 | 2026-12-24 12:22:37 UTC |
-|  | linux-x64 | v0.7.75 | 2026-12-24 12:22:37 UTC |
+| computer-use-linux | linux-arm64 | v0.7.76 | 2026-12-25 12:06:32 UTC |
+|  | linux-x64 | v0.7.76 | 2026-12-25 12:06:32 UTC |
+| computer-use-linux-cosmic | linux-arm64 | v0.7.76 | 2026-12-25 12:06:32 UTC |
+|  | linux-x64 | v0.7.76 | 2026-12-25 12:06:32 UTC |
+| computer-use-linux-indicator | linux-arm64 | v0.7.76 | 2026-12-25 12:06:32 UTC |
+|  | linux-x64 | v0.7.76 | 2026-12-25 12:06:32 UTC |
+| jlcone | darwin-arm64 | 1.0.75 | 2026-12-25 12:06:32 UTC |
+|  | linux-x64 | 1.0.75 | 2026-12-25 12:06:32 UTC |
+| clashx-meta |  | v1.4.50 | 2026-12-25 12:06:32 UTC |
+| orca | darwin-arm64 | v1.4.322 | 2026-12-25 12:06:32 UTC |
+|  | darwin-x64 | v1.4.322 | 2026-12-25 12:06:32 UTC |
+|  | linux-arm64 | v1.4.322 | 2026-12-25 12:06:32 UTC |
+|  | linux-x64 | v1.4.322 | 2026-12-25 12:06:32 UTC |
+| tern | darwin-arm64 | https://dl.stencil.so/builds/tern/20261224-172401-9f6b5a5/Tern-1.0.4-macos-arm64.zip | 2026-12-25 12:06:32 UTC |
+|  | darwin-x64 | https://dl.stencil.so/builds/tern/20261224-172401-9f6b5a5/Tern-1.0.4-macos-x86_64.zip | 2026-12-25 12:06:32 UTC |
+|  | linux-arm64 | https://dl.stencil.so/builds/tern/20261224-172401-9f6b5a5/Tern-1.0.4-linux-arm64.tar.gz | 2026-12-25 12:06:32 UTC |
+|  | linux-x64 | https://dl.stencil.so/builds/tern/20261224-172401-9f6b5a5/Tern-1.0.4-linux-x86_64.tar.gz | 2026-12-25 12:06:32 UTC |
 | oh-my-pi | darwin-arm64 | v19.8.14 | 2026-12-24 12:22:37 UTC |
 |  | darwin-x64 | v19.8.14 | 2026-12-24 12:22:37 UTC |
 |  | linux-arm64 | v19.8.14 | 2026-12-24 12:22:37 UTC |
 |  | linux-x64 | v19.8.14 | 2026-12-24 12:22:37 UTC |
-| orca | darwin-arm64 | v1.4.321 | 2026-12-24 12:22:37 UTC |
-|  | darwin-x64 | v1.4.321 | 2026-12-24 12:22:37 UTC |
-|  | linux-arm64 | v1.4.321 | 2026-12-24 12:22:37 UTC |
-|  | linux-x64 | v1.4.321 | 2026-12-24 12:22:37 UTC |
-| tern | darwin-arm64 | https://dl.stencil.so/builds/tern/20261223-151650-8055aad/Tern-1.0.3-macos-arm64.zip | 2026-12-24 12:22:37 UTC |
-|  | darwin-x64 | https://dl.stencil.so/builds/tern/20261223-151650-8055aad/Tern-1.0.3-macos-x86_64.zip | 2026-12-24 12:22:37 UTC |
-|  | linux-arm64 | https://dl.stencil.so/builds/tern/20261223-151650-8055aad/Tern-1.0.3-linux-arm64.tar.gz | 2026-12-24 12:22:37 UTC |
-|  | linux-x64 | https://dl.stencil.so/builds/tern/20261223-151650-8055aad/Tern-1.0.3-linux-x86_64.tar.gz | 2026-12-24 12:22:37 UTC |
 | verus | darwin-arm64 | 0.2026.12.20.7c69201 | 2026-12-21 12:54:53 UTC |
 |  | darwin-x64 | 0.2026.12.20.7c69201 | 2026-12-21 12:54:53 UTC |
 |  | linux-x64 | 0.2026.12.20.7c69201 | 2026-12-21 12:54:53 UTC |
@@ -41,9 +44,6 @@ Packages are sorted by their latest update, newest first.
 |  | linux-x64 | v0.2.9 | 2026-12-11 21:55:00 UTC |
 | verusfmt |  | v0.7.5 | 2026-12-08 16:35:59 UTC |
 | kicad-mcp |  | v2.10.0 | 2026-12-03 04:52:11 UTC |
-| jlcone | darwin-arm64 | 1.0.74 | 2026-11-27 14:58:34 UTC |
-|  | linux-x64 | 1.0.74 | 2026-11-27 14:58:34 UTC |
-| clashx-meta |  | v1.4.48 | 2026-11-13 13:03:33 UTC |
 | kicad-skip |  | 0.2.5 | 2026-11-11 03:12:28 UTC |
 | verit |  | 2021.06.2 | 2026-10-30 03:39:18 UTC |
 | bluetooth-manager-sidebar |  | 1.0.0 | 2026-10-30 01:56:48 UTC |

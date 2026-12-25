@@ -16,10 +16,10 @@
   };
   clashx-meta = {
     pname = "clashx-meta";
-    version = "v1.4.48";
+    version = "v1.4.50";
     src = fetchTarball {
-      url = "https://github.com/MetaCubeX/ClashX.Meta/releases/download/v1.4.48/ClashX.Meta.zip";
-      sha256 = "sha256-87iwPLMLoTck8Ec6KdLxX707GE6xSPjBlOHW1PiR3l0=";
+      url = "https://github.com/MetaCubeX/ClashX.Meta/releases/download/v1.4.50/ClashX.Meta.zip";
+      sha256 = "sha256-golI7E56aKAUxa7kSHHiPJPNpfNa1Y5IFv1p/ap68X4=";
     };
   };
   kicad-mcp = {

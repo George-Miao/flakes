@@ -8,11 +8,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-fdF+kiQzVsQzjOx1NfGCKQIPEPtJZ0HgiHRLMFBgB60=",
+            "sha256": "sha256-7ly/zRu85tLMKg5AIfOyPl1CbTFKAXVTGX8mhbjrqxc=",
             "type": "url",
-            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.75/computer-use-linux-aarch64-unknown-linux-gnu"
+            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.76/computer-use-linux-aarch64-unknown-linux-gnu"
         },
-        "version": "v0.7.75"
+        "version": "v0.7.76"
     },
     "computer-use-linux-cosmic-aarch64": {
         "cargoLock": null,
@@ -23,11 +23,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-5QE7utQjWzV71yh4rs60duLaG3CSb4wGPcTs805sJyI=",
+            "sha256": "sha256-cYI95ukXP69ikXyQPbZm9VlZn+IqMXfZUnlWK876lrg=",
             "type": "url",
-            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.75/computer-use-linux-cosmic-aarch64-unknown-linux-gnu"
+            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.76/computer-use-linux-cosmic-aarch64-unknown-linux-gnu"
         },
-        "version": "v0.7.75"
+        "version": "v0.7.76"
     },
     "computer-use-linux-cosmic-x86_64": {
         "cargoLock": null,
@@ -38,11 +38,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-tGNT0jl/HPhrfAA8+/KoaX7EvOLTDfgdv596z+/3VTY=",
+            "sha256": "sha256-Gd1aO49bD2sA5yit6vgyUa/83LtlUyF1P28Ft/j+Bv8=",
             "type": "url",
-            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.75/computer-use-linux-cosmic-x86_64-unknown-linux-gnu"
+            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.76/computer-use-linux-cosmic-x86_64-unknown-linux-gnu"
         },
-        "version": "v0.7.75"
+        "version": "v0.7.76"
     },
     "computer-use-linux-indicator-aarch64": {
         "cargoLock": null,
@@ -53,11 +53,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-6BlpEE97uLXZKnz+hVpoxHLPyBSU7lrIDCkK+oSZDTY=",
+            "sha256": "sha256-tQjgPjG/uc3ZrEDKCOrGKh6DtkUcVqt9yMjU0Xgw89s=",
             "type": "url",
-            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.75/computer-use-linux-indicator-aarch64-unknown-linux-gnu"
+            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.76/computer-use-linux-indicator-aarch64-unknown-linux-gnu"
         },
-        "version": "v0.7.75"
+        "version": "v0.7.76"
     },
     "computer-use-linux-indicator-x86_64": {
         "cargoLock": null,
@@ -68,11 +68,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-YrbtyUsu2IwcXBbjS4qdSZhduQQP9VNwQma0P3EGZqs=",
+            "sha256": "sha256-92w6UPZxt1ss/fqFB5zFHWKt3seSnRP1b9c6n+x60GM=",
             "type": "url",
-            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.75/computer-use-linux-indicator-x86_64-unknown-linux-gnu"
+            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.76/computer-use-linux-indicator-x86_64-unknown-linux-gnu"
         },
-        "version": "v0.7.75"
+        "version": "v0.7.76"
     },
     "computer-use-linux-x86_64": {
         "cargoLock": null,
@@ -83,10 +83,10 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-lD2Pcf6BIL+ZHy5+f2vRws8gIxVXO9rqMQs7BhbBFv4=",
+            "sha256": "sha256-h976lSdJMfFkeI//+tuaRxzntU9bIcnz1rLfcJfVjwY=",
             "type": "url",
-            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.75/computer-use-linux-x86_64-unknown-linux-gnu"
+            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.76/computer-use-linux-x86_64-unknown-linux-gnu"
         },
-        "version": "v0.7.75"
+        "version": "v0.7.76"
     }
 }

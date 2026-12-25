@@ -8,18 +8,18 @@
 {
   jlcone-darwin-arm64 = {
     pname = "jlcone-darwin-arm64";
-    version = "1.0.74";
+    version = "1.0.75";
     src = fetchurl {
-      url = "https://rs.jlcpcb.com/static/APP/app_version/jlcone-1.0.74-arm64.dmg";
-      sha256 = "sha256-bFGCUAYpys4BmPGaHIwTEhDr4jCoz4iWMVwyLWCrixw=";
+      url = "https://rs.jlcpcb.com/static/APP/app_version/jlcone-1.0.75-arm64.dmg";
+      sha256 = "sha256-9wEaCiBAT4/+7Q0iPJpT9qS+T0mlK5mmW72uxKjE86A=";
     };
   };
   jlcone-linux-x64 = {
     pname = "jlcone-linux-x64";
-    version = "1.0.74";
+    version = "1.0.75";
     src = fetchurl {
-      url = "https://rs.jlcpcb.com/static/APP/app_version/jlcone-1.0.74.deb";
-      sha256 = "sha256-0heMl6KVhGYOc0cQv4QPLBOcmHVBvOIQtcDOVxBoO3o=";
+      url = "https://rs.jlcpcb.com/static/APP/app_version/jlcone-1.0.75.deb";
+      sha256 = "sha256-QYJ961xNJjv6nxEroo46T70U0J6gv7ipweeBe/FyuF4=";
     };
   };
 }
