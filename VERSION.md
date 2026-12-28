@@ -8,40 +8,40 @@ Packages are sorted by their latest update, newest first.
 
 | Package name | Platform | Version | Last updated |
 | --- | --- | --- | --- |
-| computer-use-linux | linux-arm64 | v0.7.76 | 2026-12-25 12:06:32 UTC |
-|  | linux-x64 | v0.7.76 | 2026-12-25 12:06:32 UTC |
-| computer-use-linux-cosmic | linux-arm64 | v0.7.76 | 2026-12-25 12:06:32 UTC |
-|  | linux-x64 | v0.7.76 | 2026-12-25 12:06:32 UTC |
-| computer-use-linux-indicator | linux-arm64 | v0.7.76 | 2026-12-25 12:06:32 UTC |
-|  | linux-x64 | v0.7.76 | 2026-12-25 12:06:32 UTC |
+| computer-use-linux | linux-arm64 | v0.7.77 | 2026-12-28 14:07:49 UTC |
+|  | linux-x64 | v0.7.77 | 2026-12-28 14:07:49 UTC |
+| computer-use-linux-cosmic | linux-arm64 | v0.7.77 | 2026-12-28 14:07:49 UTC |
+|  | linux-x64 | v0.7.77 | 2026-12-28 14:07:49 UTC |
+| computer-use-linux-indicator | linux-arm64 | v0.7.77 | 2026-12-28 14:07:49 UTC |
+|  | linux-x64 | v0.7.77 | 2026-12-28 14:07:49 UTC |
+| verus | darwin-arm64 | 0.2026.12.27.fb52791 | 2026-12-28 14:07:49 UTC |
+|  | darwin-x64 | 0.2026.12.27.fb52791 | 2026-12-28 14:07:49 UTC |
+|  | linux-x64 | 0.2026.12.27.fb52791 | 2026-12-28 14:07:49 UTC |
+| obscura-browser-bin | darwin-arm64 | v0.3.0 | 2026-12-28 14:07:49 UTC |
+|  | darwin-x64 | v0.3.0 | 2026-12-28 14:07:49 UTC |
+|  | linux-arm64 | v0.3.0 | 2026-12-28 14:07:49 UTC |
+|  | linux-x64 | v0.3.0 | 2026-12-28 14:07:49 UTC |
+| oh-my-pi | darwin-arm64 | v19.8.15 | 2026-12-28 14:07:49 UTC |
+|  | darwin-x64 | v19.8.15 | 2026-12-28 14:07:49 UTC |
+|  | linux-arm64 | v19.8.15 | 2026-12-28 14:07:49 UTC |
+|  | linux-x64 | v19.8.15 | 2026-12-28 14:07:49 UTC |
+| orca | darwin-arm64 | v1.4.324 | 2026-12-28 14:07:49 UTC |
+|  | darwin-x64 | v1.4.324 | 2026-12-28 14:07:49 UTC |
+|  | linux-arm64 | v1.4.324 | 2026-12-28 14:07:49 UTC |
+|  | linux-x64 | v1.4.324 | 2026-12-28 14:07:49 UTC |
+| tern | darwin-arm64 | https://dl.stencil.so/builds/tern/20261228-030442-d6485d8/Tern-1.0.6-macos-arm64.zip | 2026-12-28 14:07:49 UTC |
+|  | darwin-x64 | https://dl.stencil.so/builds/tern/20261228-030442-d6485d8/Tern-1.0.6-macos-x86_64.zip | 2026-12-28 14:07:49 UTC |
+|  | linux-arm64 | https://dl.stencil.so/builds/tern/20261228-030442-d6485d8/Tern-1.0.6-linux-arm64.tar.gz | 2026-12-28 14:07:49 UTC |
+|  | linux-x64 | https://dl.stencil.so/builds/tern/20261228-030442-d6485d8/Tern-1.0.6-linux-x86_64.tar.gz | 2026-12-28 14:07:49 UTC |
 | jlcone | darwin-arm64 | 1.0.75 | 2026-12-25 12:06:32 UTC |
 |  | linux-x64 | 1.0.75 | 2026-12-25 12:06:32 UTC |
 | clashx-meta |  | v1.4.50 | 2026-12-25 12:06:32 UTC |
-| orca | darwin-arm64 | v1.4.322 | 2026-12-25 12:06:32 UTC |
-|  | darwin-x64 | v1.4.322 | 2026-12-25 12:06:32 UTC |
-|  | linux-arm64 | v1.4.322 | 2026-12-25 12:06:32 UTC |
-|  | linux-x64 | v1.4.322 | 2026-12-25 12:06:32 UTC |
-| tern | darwin-arm64 | https://dl.stencil.so/builds/tern/20261224-172401-9f6b5a5/Tern-1.0.4-macos-arm64.zip | 2026-12-25 12:06:32 UTC |
-|  | darwin-x64 | https://dl.stencil.so/builds/tern/20261224-172401-9f6b5a5/Tern-1.0.4-macos-x86_64.zip | 2026-12-25 12:06:32 UTC |
-|  | linux-arm64 | https://dl.stencil.so/builds/tern/20261224-172401-9f6b5a5/Tern-1.0.4-linux-arm64.tar.gz | 2026-12-25 12:06:32 UTC |
-|  | linux-x64 | https://dl.stencil.so/builds/tern/20261224-172401-9f6b5a5/Tern-1.0.4-linux-x86_64.tar.gz | 2026-12-25 12:06:32 UTC |
-| oh-my-pi | darwin-arm64 | v19.8.14 | 2026-12-24 12:22:37 UTC |
-|  | darwin-x64 | v19.8.14 | 2026-12-24 12:22:37 UTC |
-|  | linux-arm64 | v19.8.14 | 2026-12-24 12:22:37 UTC |
-|  | linux-x64 | v19.8.14 | 2026-12-24 12:22:37 UTC |
-| verus | darwin-arm64 | 0.2026.12.20.7c69201 | 2026-12-21 12:54:53 UTC |
-|  | darwin-x64 | 0.2026.12.20.7c69201 | 2026-12-21 12:54:53 UTC |
-|  | linux-x64 | 0.2026.12.20.7c69201 | 2026-12-21 12:54:53 UTC |
 | vscode-insider | darwin-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/c8a9e84ff2ee7145a054e64601e1e08d43ac3951/VSCode-darwin-arm64.zip | 2026-12-19 10:41:40 UTC |
 |  | linux-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/c8a9e84ff2ee7145a054e64601e1e08d43ac3951/code-insider-arm64-1797639226.tar.gz | 2026-12-19 10:41:40 UTC |
 |  | linux-x64 | https://vscode.download.prss.microsoft.com/dbazure/download/insider/c8a9e84ff2ee7145a054e64601e1e08d43ac3951/code-insider-x64-1797639268.tar.gz | 2026-12-19 10:41:40 UTC |
 | vscode | darwin-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/stable/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/VSCode-darwin-arm64.zip | 2026-12-19 10:41:40 UTC |
 |  | linux-arm64 | https://vscode.download.prss.microsoft.com/dbazure/download/stable/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/code-stable-arm64-1797642897.tar.gz | 2026-12-19 10:41:40 UTC |
 |  | linux-x64 | https://vscode.download.prss.microsoft.com/dbazure/download/stable/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/code-stable-x64-1797643138.tar.gz | 2026-12-19 10:41:40 UTC |
-| obscura-browser-bin | darwin-arm64 | v0.2.9 | 2026-12-11 21:55:00 UTC |
-|  | darwin-x64 | v0.2.9 | 2026-12-11 21:55:00 UTC |
-|  | linux-arm64 | v0.2.9 | 2026-12-11 21:55:00 UTC |
-|  | linux-x64 | v0.2.9 | 2026-12-11 21:55:00 UTC |
 | verusfmt |  | v0.7.5 | 2026-12-08 16:35:59 UTC |
 | kicad-mcp |  | v2.10.0 | 2026-12-03 04:52:11 UTC |
 | kicad-skip |  | 0.2.5 | 2026-11-11 03:12:28 UTC |
