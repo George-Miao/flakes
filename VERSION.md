@@ -8,6 +8,18 @@ Packages are sorted by their latest update, newest first.
 
 | Package name | Platform | Version | Last updated |
 | --- | --- | --- | --- |
+| oh-my-pi | darwin-arm64 | v19.8.16 | 2026-12-29 13:28:49 UTC |
+|  | darwin-x64 | v19.8.16 | 2026-12-29 13:28:49 UTC |
+|  | linux-arm64 | v19.8.16 | 2026-12-29 13:28:49 UTC |
+|  | linux-x64 | v19.8.16 | 2026-12-29 13:28:49 UTC |
+| orca | darwin-arm64 | v1.4.326 | 2026-12-29 13:28:49 UTC |
+|  | darwin-x64 | v1.4.326 | 2026-12-29 13:28:49 UTC |
+|  | linux-arm64 | v1.4.326 | 2026-12-29 13:28:49 UTC |
+|  | linux-x64 | v1.4.326 | 2026-12-29 13:28:49 UTC |
+| tern | darwin-arm64 | https://dl.stencil.so/builds/tern/20261229-042324-e66a2e0/Tern-1.0.7-macos-arm64.zip | 2026-12-29 13:28:49 UTC |
+|  | darwin-x64 | https://dl.stencil.so/builds/tern/20261229-042324-e66a2e0/Tern-1.0.7-macos-x86_64.zip | 2026-12-29 13:28:49 UTC |
+|  | linux-arm64 | https://dl.stencil.so/builds/tern/20261229-042324-e66a2e0/Tern-1.0.7-linux-arm64.tar.gz | 2026-12-29 13:28:49 UTC |
+|  | linux-x64 | https://dl.stencil.so/builds/tern/20261229-042324-e66a2e0/Tern-1.0.7-linux-x86_64.tar.gz | 2026-12-29 13:28:49 UTC |
 | computer-use-linux | linux-arm64 | v0.7.77 | 2026-12-28 14:07:49 UTC |
 |  | linux-x64 | v0.7.77 | 2026-12-28 14:07:49 UTC |
 | computer-use-linux-cosmic | linux-arm64 | v0.7.77 | 2026-12-28 14:07:49 UTC |
@@ -21,18 +33,6 @@ Packages are sorted by their latest update, newest first.
 |  | darwin-x64 | v0.3.0 | 2026-12-28 14:07:49 UTC |
 |  | linux-arm64 | v0.3.0 | 2026-12-28 14:07:49 UTC |
 |  | linux-x64 | v0.3.0 | 2026-12-28 14:07:49 UTC |
-| oh-my-pi | darwin-arm64 | v19.8.15 | 2026-12-28 14:07:49 UTC |
-|  | darwin-x64 | v19.8.15 | 2026-12-28 14:07:49 UTC |
-|  | linux-arm64 | v19.8.15 | 2026-12-28 14:07:49 UTC |
-|  | linux-x64 | v19.8.15 | 2026-12-28 14:07:49 UTC |
-| orca | darwin-arm64 | v1.4.324 | 2026-12-28 14:07:49 UTC |
-|  | darwin-x64 | v1.4.324 | 2026-12-28 14:07:49 UTC |
-|  | linux-arm64 | v1.4.324 | 2026-12-28 14:07:49 UTC |
-|  | linux-x64 | v1.4.324 | 2026-12-28 14:07:49 UTC |
-| tern | darwin-arm64 | https://dl.stencil.so/builds/tern/20261228-030442-d6485d8/Tern-1.0.6-macos-arm64.zip | 2026-12-28 14:07:49 UTC |
-|  | darwin-x64 | https://dl.stencil.so/builds/tern/20261228-030442-d6485d8/Tern-1.0.6-macos-x86_64.zip | 2026-12-28 14:07:49 UTC |
-|  | linux-arm64 | https://dl.stencil.so/builds/tern/20261228-030442-d6485d8/Tern-1.0.6-linux-arm64.tar.gz | 2026-12-28 14:07:49 UTC |
-|  | linux-x64 | https://dl.stencil.so/builds/tern/20261228-030442-d6485d8/Tern-1.0.6-linux-x86_64.tar.gz | 2026-12-28 14:07:49 UTC |
 | jlcone | darwin-arm64 | 1.0.75 | 2026-12-25 12:06:32 UTC |
 |  | linux-x64 | 1.0.75 | 2026-12-25 12:06:32 UTC |
 | clashx-meta |  | v1.4.50 | 2026-12-25 12:06:32 UTC |
