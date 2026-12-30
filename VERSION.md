@@ -8,24 +8,25 @@ Packages are sorted by their latest update, newest first.
 
 | Package name | Platform | Version | Last updated |
 | --- | --- | --- | --- |
-| oh-my-pi | darwin-arm64 | v19.8.16 | 2026-12-29 13:28:49 UTC |
-|  | darwin-x64 | v19.8.16 | 2026-12-29 13:28:49 UTC |
-|  | linux-arm64 | v19.8.16 | 2026-12-29 13:28:49 UTC |
-|  | linux-x64 | v19.8.16 | 2026-12-29 13:28:49 UTC |
-| orca | darwin-arm64 | v1.4.326 | 2026-12-29 13:28:49 UTC |
-|  | darwin-x64 | v1.4.326 | 2026-12-29 13:28:49 UTC |
-|  | linux-arm64 | v1.4.326 | 2026-12-29 13:28:49 UTC |
-|  | linux-x64 | v1.4.326 | 2026-12-29 13:28:49 UTC |
+| computer-use-linux | linux-arm64 | v0.7.78 | 2026-12-30 12:46:30 UTC |
+|  | linux-x64 | v0.7.78 | 2026-12-30 12:46:30 UTC |
+| computer-use-linux-cosmic | linux-arm64 | v0.7.78 | 2026-12-30 12:46:30 UTC |
+|  | linux-x64 | v0.7.78 | 2026-12-30 12:46:30 UTC |
+| computer-use-linux-indicator | linux-arm64 | v0.7.78 | 2026-12-30 12:46:30 UTC |
+|  | linux-x64 | v0.7.78 | 2026-12-30 12:46:30 UTC |
+| nordic-wallpaper |  | fcbb3042329c90444a6323689a6c91b62734d825 | 2026-12-30 12:46:30 UTC |
+| oh-my-pi | darwin-arm64 | v19.9.0 | 2026-12-30 12:46:30 UTC |
+|  | darwin-x64 | v19.9.0 | 2026-12-30 12:46:30 UTC |
+|  | linux-arm64 | v19.9.0 | 2026-12-30 12:46:30 UTC |
+|  | linux-x64 | v19.9.0 | 2026-12-30 12:46:30 UTC |
+| orca | darwin-arm64 | v1.4.327 | 2026-12-30 12:46:30 UTC |
+|  | darwin-x64 | v1.4.327 | 2026-12-30 12:46:30 UTC |
+|  | linux-arm64 | v1.4.327 | 2026-12-30 12:46:30 UTC |
+|  | linux-x64 | v1.4.327 | 2026-12-30 12:46:30 UTC |
 | tern | darwin-arm64 | https://dl.stencil.so/builds/tern/20261229-042324-e66a2e0/Tern-1.0.7-macos-arm64.zip | 2026-12-29 13:28:49 UTC |
 |  | darwin-x64 | https://dl.stencil.so/builds/tern/20261229-042324-e66a2e0/Tern-1.0.7-macos-x86_64.zip | 2026-12-29 13:28:49 UTC |
 |  | linux-arm64 | https://dl.stencil.so/builds/tern/20261229-042324-e66a2e0/Tern-1.0.7-linux-arm64.tar.gz | 2026-12-29 13:28:49 UTC |
 |  | linux-x64 | https://dl.stencil.so/builds/tern/20261229-042324-e66a2e0/Tern-1.0.7-linux-x86_64.tar.gz | 2026-12-29 13:28:49 UTC |
-| computer-use-linux | linux-arm64 | v0.7.77 | 2026-12-28 14:07:49 UTC |
-|  | linux-x64 | v0.7.77 | 2026-12-28 14:07:49 UTC |
-| computer-use-linux-cosmic | linux-arm64 | v0.7.77 | 2026-12-28 14:07:49 UTC |
-|  | linux-x64 | v0.7.77 | 2026-12-28 14:07:49 UTC |
-| computer-use-linux-indicator | linux-arm64 | v0.7.77 | 2026-12-28 14:07:49 UTC |
-|  | linux-x64 | v0.7.77 | 2026-12-28 14:07:49 UTC |
 | verus | darwin-arm64 | 0.2026.12.27.fb52791 | 2026-12-28 14:07:49 UTC |
 |  | darwin-x64 | 0.2026.12.27.fb52791 | 2026-12-28 14:07:49 UTC |
 |  | linux-x64 | 0.2026.12.27.fb52791 | 2026-12-28 14:07:49 UTC |
@@ -51,5 +52,4 @@ Packages are sorted by their latest update, newest first.
 | breezex-black |  | v2.0.1 | 2026-10-30 01:26:45 UTC |
 | breezex-dark |  | v2.0.1 | 2026-10-30 01:26:45 UTC |
 | breezex-light |  | v2.0.1 | 2026-10-30 01:26:45 UTC |
-| nordic-wallpaper |  | 7a8e3bcabafbefd1c5b19229841b9bf377a4b765 | 2026-08-11 03:03:28 UTC |
 | pop-wallpaper |  | f79c2e | 2026-08-11 03:03:28 UTC |

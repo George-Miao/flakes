@@ -43,15 +43,15 @@
   };
   nordic-wallpaper = {
     pname = "nordic-wallpaper";
-    version = "7a8e3bcabafbefd1c5b19229841b9bf377a4b765";
+    version = "fcbb3042329c90444a6323689a6c91b62734d825";
     src = fetchFromGitHub {
       owner = "linuxdotexe";
       repo = "nordic-wallpapers";
-      rev = "7a8e3bcabafbefd1c5b19229841b9bf377a4b765";
+      rev = "fcbb3042329c90444a6323689a6c91b62734d825";
       fetchSubmodules = false;
-      sha256 = "sha256-clRGfUqKD4/v5bNj/lI5pKDdf6qraZXJBWZtBLLqF50=";
+      sha256 = "sha256-dGuhdcfxI9LF0DtgsykL24MDzdhlTiCa3zcXIBXkuN4=";
     };
-    date = "2025-12-31";
+    date = "2026-12-30";
   };
   pop-wallpaper = {
     pname = "pop-wallpaper";
