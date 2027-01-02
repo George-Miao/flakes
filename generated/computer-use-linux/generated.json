@@ -8,11 +8,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-GX1sEL4BtYntUjhn9LwUbtpc8MTPUWca4yMV94b35Gg=",
+            "sha256": "sha256-sjWIC6Hz34CUK+15GlvTk1xgUNGcxIDIDUWJJ2zFEc8=",
             "type": "url",
-            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.81/computer-use-linux-aarch64-unknown-linux-gnu"
+            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.83/computer-use-linux-aarch64-unknown-linux-gnu"
         },
-        "version": "v0.7.81"
+        "version": "v0.7.83"
     },
     "computer-use-linux-cosmic-aarch64": {
         "cargoLock": null,
@@ -23,11 +23,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-Mqvx3VbT1PfdTuTTt92HeTgdHd7r0j3X4+fYizTeiOc=",
+            "sha256": "sha256-D/86d5NRrGWLw4CAmTOW3Tqk0vdZhlDz/4QA9T9+e9M=",
             "type": "url",
-            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.81/computer-use-linux-cosmic-aarch64-unknown-linux-gnu"
+            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.83/computer-use-linux-cosmic-aarch64-unknown-linux-gnu"
         },
-        "version": "v0.7.81"
+        "version": "v0.7.83"
     },
     "computer-use-linux-cosmic-x86_64": {
         "cargoLock": null,
@@ -38,11 +38,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-VtkWaLiiq9ozy2Sicufuow1M5JuAiJT2l1fJ7tjVVIs=",
+            "sha256": "sha256-xKIbJ3hiourfVQ6Q3wYviZVTIsBvzNOTPsjmNrrUpgY=",
             "type": "url",
-            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.81/computer-use-linux-cosmic-x86_64-unknown-linux-gnu"
+            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.83/computer-use-linux-cosmic-x86_64-unknown-linux-gnu"
         },
-        "version": "v0.7.81"
+        "version": "v0.7.83"
     },
     "computer-use-linux-indicator-aarch64": {
         "cargoLock": null,
@@ -53,11 +53,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-fmKkhs7M05ZsnOQ3u4Ftg0kJOn3lre6n4nD1QT9Dr84=",
+            "sha256": "sha256-ZOFC+ZrRdX02IGdDBNAYqFlja6oDqDyrYU3nKaxuDec=",
             "type": "url",
-            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.81/computer-use-linux-indicator-aarch64-unknown-linux-gnu"
+            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.83/computer-use-linux-indicator-aarch64-unknown-linux-gnu"
         },
-        "version": "v0.7.81"
+        "version": "v0.7.83"
     },
     "computer-use-linux-indicator-x86_64": {
         "cargoLock": null,
@@ -68,11 +68,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-7rvDEVz+tiLvQ5DKbtz9ME3IvaUoIl8ZeuSCcdu0irE=",
+            "sha256": "sha256-Fj2IZLfuH/m8ZxJP9749r5g0SsKh+pYthXeLoJjeNL8=",
             "type": "url",
-            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.81/computer-use-linux-indicator-x86_64-unknown-linux-gnu"
+            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.83/computer-use-linux-indicator-x86_64-unknown-linux-gnu"
         },
-        "version": "v0.7.81"
+        "version": "v0.7.83"
     },
     "computer-use-linux-x86_64": {
         "cargoLock": null,
@@ -83,10 +83,10 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-wi9i+IJnD0MQg4m5BU7urb4PVYwX5D6C+OzDaASn5y4=",
+            "sha256": "sha256-NTsayor6IJW2S+swjWHAUtQFJ/ItQjSL3EctRh7mXQs=",
             "type": "url",
-            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.81/computer-use-linux-x86_64-unknown-linux-gnu"
+            "url": "https://github.com/agent-sh/computer-use-linux/releases/download/v0.7.83/computer-use-linux-x86_64-unknown-linux-gnu"
         },
-        "version": "v0.7.81"
+        "version": "v0.7.83"
     }
 }
